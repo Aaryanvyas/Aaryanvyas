@@ -76,6 +76,7 @@ const developer = {
 
 | Project | Highlights | Stack |
 |---|---|---|
+| **[`signhook`](https://github.com/Aaryanvyas/signhook)** | Zero-dependency webhook inspector, cryptographic re-signer (Stripe, GitHub, Shopify, HMAC), synthetic preset sender & localhost replay workbench | TypeScript, Node.js |
 | **[`pubenv-check`](https://github.com/Aaryanvyas/pubenv-check)** | Zero-dependency CLI detecting client-exposed `.env` secrets (`NEXT_PUBLIC_*`, `VITE_*`), `.env.example` drift, `'use client'` leaks & generating `env.d.ts` | TypeScript, Node.js |
 | **[`leetcf-extension`](https://github.com/Aaryanvyas/leetcf-extension)** | Chrome extension transforming Codeforces problem pages into a LeetCode-style split-pane editor with an interactive test runner | JavaScript, Manifest V3 |
 | **[`TypePulse`](https://github.com/Aaryanvyas/TypePulse)** | Privacy-first Windows desktop typing HUD with real-time WPM speedometer, XP leveling, and weekly analytics | Python, CustomTkinter |
