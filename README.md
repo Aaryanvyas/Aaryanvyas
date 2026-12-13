@@ -72,6 +72,20 @@ const developer = {
 
 ---
 
+## 🚀 Featured Projects & Open Source
+
+| Project | Highlights | Stack |
+|---|---|---|
+| **[`pubenv-check`](https://github.com/Aaryanvyas/pubenv-check)** | Zero-dependency CLI detecting client-exposed `.env` secrets (`NEXT_PUBLIC_*`, `VITE_*`), `.env.example` drift, `'use client'` leaks & generating `env.d.ts` | TypeScript, Node.js |
+| **[`leetcf-extension`](https://github.com/Aaryanvyas/leetcf-extension)** | Chrome extension transforming Codeforces problem pages into a LeetCode-style split-pane editor with an interactive test runner | JavaScript, Manifest V3 |
+| **[`TypePulse`](https://github.com/Aaryanvyas/TypePulse)** | Privacy-first Windows desktop typing HUD with real-time WPM speedometer, XP leveling, and weekly analytics | Python, CustomTkinter |
+| **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
+| **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
+
+- 🌐 **Open Source Contributions:** **31+ merged pull requests** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`simple-invoicing-free-gst-billing-software`](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software).
+
+---
+
 ## 📊 GitHub Metrics & Statistics
 
 <div align="center">
