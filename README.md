@@ -76,39 +76,47 @@ const developer = {
 
 | Project | Highlights | Stack |
 |---|---|---|
-| **[`signhook`](https://github.com/Aaryanvyas/signhook)** | Zero-dependency webhook inspector, cryptographic re-signer (Stripe, GitHub, Shopify, HMAC), synthetic preset sender & localhost replay workbench | TypeScript, Node.js |
-| **[`pubenv-check`](https://github.com/Aaryanvyas/pubenv-check)** | Zero-dependency CLI detecting client-exposed `.env` secrets (`NEXT_PUBLIC_*`, `VITE_*`), `.env.example` drift, `'use client'` leaks & generating `env.d.ts` | TypeScript, Node.js |
+| **[`signhook`](https://github.com/Aaryanvyas/signhook)** | Zero-dependency webhook inspector, cryptographic re-signer (Stripe, Razorpay, GitHub, Shopify, Slack, Linear, Svix/Clerk, HMAC), localhost replay & [live playground](https://aaryanvyas.github.io/signhook/) | TypeScript, Node.js |
+| **[`pubenv-check`](https://github.com/Aaryanvyas/pubenv-check)** | Zero-dependency CLI & [GitHub Action](https://github.com/Aaryanvyas/pubenv-check/releases/tag/v0.1.0) detecting client-exposed `.env` secrets, `.env.example` drift, `'use client'` leaks & [live demo](https://aaryanvyas.github.io/pubenv-check/) | TypeScript, Node.js |
 | **[`leetcf-extension`](https://github.com/Aaryanvyas/leetcf-extension)** | Chrome extension transforming Codeforces problem pages into a LeetCode-style split-pane editor with an interactive test runner | JavaScript, Manifest V3 |
 | **[`TypePulse`](https://github.com/Aaryanvyas/TypePulse)** | Privacy-first Windows desktop typing HUD with real-time WPM speedometer, XP leveling, and weekly analytics | Python, CustomTkinter |
 | **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
 | **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
 
-- 🌐 **Open Source Contributions:** **31+ merged pull requests** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`simple-invoicing-free-gst-billing-software`](https://github.com/nikhilb2/simple-invoicing-free-gst-billing-software).
+- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->37+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
 
 ---
 
-## 📊 GitHub Metrics & Statistics
+## 📊 GitHub Metrics & Statistics *(Auto-Updated Daily)*
 
 <div align="center">
   <table border="0">
     <tr>
-      <!-- Stats Card -->
       <td width="50%" align="center" style="border: none;">
-        <img src="https://github-readme-stats.vercel.app/api?username=Aaryanvyas&show_icons=true&theme=dark&bg_color=06020f&title_color=00f0ff&text_color=94a3b8&icon_color=ff007f&border_color=a855f7&hide_border=false" width="400" alt="Aaryan's GitHub Stats" />
+        <img src="./metrics-overview.svg" width="415" alt="Aaryan's GitHub Stats" />
       </td>
-      <!-- Top Languages Card -->
       <td width="50%" align="center" style="border: none;">
-        <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Aaryanvyas&layout=compact&theme=dark&bg_color=06020f&title_color=00f0ff&text_color=94a3b8&icon_color=ff007f&border_color=a855f7&hide_border=false" width="400" alt="Aaryan's Top Languages" />
+        <img src="./metrics-languages.svg" width="415" alt="Aaryan's Top Languages" />
       </td>
     </tr>
     <tr>
-      <!-- Streak Card (Spans across or centered below) -->
-      <td colspan="2" align="center" style="border: none; padding-top: 15px;">
-        <img src="https://github-readme-streak-stats.herokuapp.com/?user=Aaryanvyas&theme=dark&background=06020f&fire=ff007f&ring=a855f7&currStreakNum=00f0ff&sideNums=e2e8f0&sideLabels=94a3b8&dates=94a3b8&border=a855f7" width="815" alt="Aaryan's Commit Streak" />
+      <td colspan="2" align="center" style="border: none; padding-top: 12px;">
+        <img src="./metrics-streak.svg" width="850" alt="Aaryan's Commit Streak" />
       </td>
     </tr>
   </table>
 </div>
+
+<!-- RECENT_PRS:START -->
+- **Latest Snapshot (2026-12-14):** **37** merged PRs • **749** contributions (12m) • **11d** active streak (**27d** best) • **16** public repos • Top stack: JavaScript, Python, TypeScript, CSS
+
+**Recently Merged Open-Source PRs:**
+- [`xukobong/nodedots#47`](https://github.com/xukobong/nodedots/pull/47) — fix(engine): keep partly-resolved star barrels uncertain
+- [`BakaryGibba/oss-issue-radar#87`](https://github.com/BakaryGibba/oss-issue-radar/pull/87) — test: cover contribution_rules() claim and AI policy rules
+- [`xukobong/nodedots#46`](https://github.com/xukobong/nodedots/pull/46) — fix(engine): ignore default export removal through star barrels
+- [`lingdojo/kana-dojo#35481`](https://github.com/lingdojo/kana-dojo/pull/35481) — content: add new japanese proverb
+- [`aniru-dh21/snap-validate#99`](https://github.com/aniru-dh21/snap-validate/pull/99) — docs: document and test out-of-order async validation
+<!-- RECENT_PRS:END -->
 
 ---
 
