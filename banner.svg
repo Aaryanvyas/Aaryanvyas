@@ -75,7 +75,8 @@
   </g>
 
   <!-- Right Minimal Isometric Architecture Motif -->
-  <g transform="translate(650, 72)" class="iso-float">
+  <g transform="translate(650, 72)">
+    <g class="iso-float">
     <rect x="-12" y="-12" width="164" height="156" rx="14" fill="#11161e" stroke="#30363d" />
     <text x="4" y="10" fill="#64748b" font-family="ui-monospace, monospace" font-size="9.5" font-weight="600">~/workspace/git-pulse</text>
     <!-- Mini Isometric 3D Cubes Cluster -->
@@ -97,5 +98,6 @@
       <polygon points="0,32 20,22 20,36 0,46" fill="#0e4429" />
     </g>
     <text x="4" y="134" fill="#39d353" font-family="ui-monospace, monospace" font-size="9.5">status: shipping cleanly</text>
+    </g>
   </g>
 </svg>
