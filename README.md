@@ -1,4 +1,4 @@
-﻿# âœ¦ Hello World, I'm Aaryan! âœ¦
+# ✦ Hello World, I'm Aaryan! ✦
 
 <div align="center">
   <!-- Premium Header Banner -->
@@ -10,20 +10,20 @@
 
   <!-- Tagline & Quick Stats -->
   <p align="center">
-    <strong>Full-Stack Software Engineer &amp; Designer</strong> â€¢ Crafting High-Performance Interactive Web Experiences
+    <strong>Full-Stack Software Engineer &amp; Designer</strong> • Crafting High-Performance Interactive Web Experiences
   </p>
 
   <p align="center">
-    <a href="https://github.com/Aaryanvyas"><img src="https://img.shields.io/github/followers/Aaryanvyas?label=Followers&style=flat-square&color=a855f7&logo=github" alt="GitHub followers" /></a>
-    <a href="https://github.com/Aaryanvyas"><img src="https://img.shields.io/github/stars/Aaryanvyas?label=Total%20Stars&style=flat-square&color=00f0ff&logo=git" alt="GitHub stars" /></a>
-    <a href="https://aaryanvyas.github.io/"><img src="https://img.shields.io/badge/Interactive_Profile-ReactBits_Live-00f0ff?style=flat-square&logo=react&logoColor=06020f" alt="Interactive ReactBits Profile" /></a>
-    <a href="mailto:aryanvyas456@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-ff007f?style=flat-square&logo=gmail&logoColor=white" alt="Email Aaryan" /></a>
+    <a href="https://github.com/Aaryanvyas"><img src="https://img.shields.io/github/followers/Aaryanvyas?label=Followers&style=flat-square&color=0ea5e9&logo=github" alt="GitHub followers" /></a>
+    <a href="https://github.com/Aaryanvyas"><img src="https://img.shields.io/github/stars/Aaryanvyas?label=Total%20Stars&style=flat-square&color=f59e0b&logo=git" alt="GitHub stars" /></a>
+    <a href="https://aaryanvyas.github.io/"><img src="https://img.shields.io/badge/Interactive_Profile-Live_Studio-10b981?style=flat-square&logo=react&logoColor=ffffff" alt="Interactive Profile Studio" /></a>
+    <a href="mailto:aryanvyas456@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-334155?style=flat-square&logo=gmail&logoColor=white" alt="Email Aaryan" /></a>
   </p>
 </div>
 
 ---
 
-## âš¡ About Me
+## ⚡ About Me
 
 ```javascript
 const developer = {
@@ -35,16 +35,16 @@ const developer = {
 };
 ```
 
-* ðŸš€ I specialize in building robust, interactive web applications with a focus on polished visuals and high performance.
-* ðŸŽ¨ Passionate about UI/UX design, micro-animations, and theme systems.
-* ðŸ› ï¸ Constantly exploring cloud infrastructure, edge-computing, and modular design patterns.
-* ðŸ“¬ Reach out at [aryanvyas456@gmail.com](mailto:aryanvyas456@gmail.com) for collaboration!
+* 🚀 I specialize in building robust, interactive web applications with a focus on polished visuals and high performance.
+* 🎨 Passionate about UI/UX design, micro-animations, and theme systems.
+* 🛠️ Constantly exploring cloud infrastructure, edge-computing, and modular design patterns.
+* 📬 Reach out at [aryanvyas456@gmail.com](mailto:aryanvyas456@gmail.com) for collaboration!
 
 ---
 
-## ðŸ› ï¸ My Tech Stack
+## 🛠️ My Tech Stack
 
-### ðŸ’» Frontend Architecture & Styling
+### 💻 Frontend Architecture & Styling
 <p align="left">
   <img src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/TypeScript-007ACC?style=for-the-badge&logo=typescript&logoColor=white" alt="TypeScript" />
@@ -54,7 +54,7 @@ const developer = {
   <img src="https://img.shields.io/badge/Tailwind_CSS-38B2AC?style=for-the-badge&logo=tailwind-css&logoColor=white" alt="TailwindCSS" />
 </p>
 
-### âš™ï¸ Backend & Database Systems
+### ⚙️ Backend & Database Systems
 <p align="left">
   <img src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white" alt="Node.js" />
   <img src="https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white" alt="Express" />
@@ -63,7 +63,7 @@ const developer = {
   <img src="https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white" alt="Redis" />
 </p>
 
-### ðŸ› ï¸ Developer Tools & Design
+### 🛠️ Developer Tools & Design
 <p align="left">
   <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git" />
   <img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
@@ -73,7 +73,7 @@ const developer = {
 
 ---
 
-## ðŸš€ Featured Projects & Open Source
+## 🚀 Featured Projects & Open Source
 
 | Project | Highlights | Stack |
 |---|---|---|
@@ -84,11 +84,11 @@ const developer = {
 | **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
 | **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
 
-- ðŸŒ **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->44+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
+- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->44+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
 
 ---
 
-## ðŸ“Š GitHub Metrics & Statistics *(Auto-Updated Daily)*
+## 📊 GitHub Metrics & Statistics *(Auto-Updated Daily)*
 
 <div align="center">
   <table border="0">
@@ -117,29 +117,29 @@ const developer = {
         <picture>
           <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaryanvyas/Aaryanvyas/output/github-snake-dark.svg" />
           <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aaryanvyas/Aaryanvyas/output/github-snake.svg" />
-          <img src="https://raw.githubusercontent.com/Aaryanvyas/Aaryanvyas/output/github-snake-dark.svg" width="850" alt="Cyber-neon snake eating GitHub contributions" />
+          <img src="https://raw.githubusercontent.com/Aaryanvyas/Aaryanvyas/output/github-snake-dark.svg" width="850" alt="GitHub Contribution Snake" />
         </picture>
         <br/>
-        <sub>Explore the <a href="https://aaryanvyas.github.io/">interactive ReactBits Commit Explorer</a> (live 3D Isometric Skyline, Cyber Snake replay &amp; yearwise telemetry).</sub>
+        <sub>Explore the <a href="https://aaryanvyas.github.io/">interactive ReactBits Commit Studio</a> (3D Isometric Skyline, Snake Replay &amp; 4 curated themes).</sub>
       </td>
     </tr>
   </table>
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-15):** **44** merged PRs â€¢ **779** total contributions (2024â€“2026) â€¢ **12d** active streak (**27d** best) â€¢ **18** public repos â€¢ Top stack: TypeScript, JavaScript, Python, CSS
+- **Latest Snapshot (2026-12-15):** **44** merged PRs • **782** total contributions (2024–2026) • **12d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
-- [`xukobong/nodedots#51`](https://github.com/xukobong/nodedots/pull/51) â€” fix(engine): respect Next.js pageExtensions for route files
-- [`srpadmanabhuni/agentest#902`](https://github.com/srpadmanabhuni/agentest/pull/902) â€” test(t6-008): add pass/fail trace pair for late constraint retention
-- [`xukobong/nodedots#49`](https://github.com/xukobong/nodedots/pull/49) â€” fix(engine): resolve effective exports across nested star barrels
-- [`xukobong/nodedots#47`](https://github.com/xukobong/nodedots/pull/47) â€” fix(engine): keep partly-resolved star barrels uncertain
-- [`BakaryGibba/oss-issue-radar#87`](https://github.com/BakaryGibba/oss-issue-radar/pull/87) â€” test: cover contribution_rules() claim and AI policy rules
+- [`xukobong/nodedots#51`](https://github.com/xukobong/nodedots/pull/51) — fix(engine): respect Next.js pageExtensions for route files
+- [`srpadmanabhuni/agentest#902`](https://github.com/srpadmanabhuni/agentest/pull/902) — test(t6-008): add pass/fail trace pair for late constraint retention
+- [`xukobong/nodedots#49`](https://github.com/xukobong/nodedots/pull/49) — fix(engine): resolve effective exports across nested star barrels
+- [`xukobong/nodedots#47`](https://github.com/xukobong/nodedots/pull/47) — fix(engine): keep partly-resolved star barrels uncertain
+- [`BakaryGibba/oss-issue-radar#87`](https://github.com/BakaryGibba/oss-issue-radar/pull/87) — test: cover contribution_rules() claim and AI policy rules
 <!-- RECENT_PRS:END -->
 
 ---
 
 <div align="center">
-  <p><i>Built with neon precision, animated telemetry, and open-source momentum.</i></p>
+  <p><i>Crafted with clean architecture, animated telemetry, and open-source momentum.</i></p>
 
 </div>

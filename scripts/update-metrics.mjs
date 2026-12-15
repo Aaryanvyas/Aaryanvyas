@@ -209,12 +209,14 @@ function heatLevel(count, maxCount) {
 }
 
 const ISO_PALETTE = {
-  0: { top: "#191536", left: "#110e26", right: "#0c0a1c", stroke: "#292352" },
-  1: { top: "#6d28d9", left: "#4c1d95", right: "#3b0764", stroke: "#8b5cf6" },
-  2: { top: "#a855f7", left: "#7e22ce", right: "#581c87", stroke: "#c084fc" },
-  3: { top: "#f472b6", left: "#db2777", right: "#9d174d", stroke: "#f9a8d4" },
-  4: { top: "#22d3ee", left: "#06b6d4", right: "#0e7490", stroke: "#a5f3fc" },
+  0: { top: "#161b22", left: "#11161d", right: "#0b0f14", stroke: "#262c36" },
+  1: { top: "#0e4429", left: "#0a331f", right: "#062315", stroke: "#196127" },
+  2: { top: "#006d32", left: "#005427", right: "#003d1c", stroke: "#238636" },
+  3: { top: "#26a641", left: "#1b7e31", right: "#145d24", stroke: "#3fb950" },
+  4: { top: "#39d353", left: "#26a641", right: "#196c2e", stroke: "#6ee7b7" },
 };
+
+const GOLD_PEAK = { top: "#fbbf24", left: "#d97706", right: "#92400e", stroke: "#fde68a" };
 
 function renderCommitsSvg(stats) {
   const width = 850;
@@ -226,7 +228,7 @@ function renderCommitsSvg(stats) {
     1,
   );
 
-  // Isometric 3D grid geometry centered around (425, 165)
+  // Isometric 3D grid geometry centered cleanly
   const dx = 6.75;
   const dy = 3.55;
   const cols = rollingWeeks.length || 53;
@@ -241,7 +243,8 @@ function renderCommitsSvg(stats) {
       const row = new Date(`${day.date}T00:00:00Z`).getUTCDay();
       const count = day.contributionCount;
       const level = heatLevel(count, rollingMax);
-      const colors = ISO_PALETTE[level];
+      const isPeakHighlight = count >= Math.max(20, Math.round(rollingMax * 0.55));
+      const colors = isPeakHighlight ? GOLD_PEAK : ISO_PALETTE[level];
       const cx = originX + (col - row) * dx;
       const cy = originY + (col + row) * dy;
       const h =
@@ -255,9 +258,8 @@ function renderCommitsSvg(stats) {
       const pRight = `${cx.toFixed(1)},${(topY + dy).toFixed(1)} ${(cx + dx).toFixed(1)},${topY.toFixed(1)} ${(cx + dx).toFixed(1)},${cy.toFixed(1)} ${cx.toFixed(1)},${(cy + dy).toFixed(1)}`;
 
       const cls = level > 0 ? ` class="t${col % 8}"` : "";
-      const glow = level === 4 ? ' filter="url(#cyanIsoGlow)"' : "";
       prisms.push(
-        `<g${cls}${glow}><title>${escXml(day.date)}: ${count} contribution(s)</title>` +
+        `<g${cls}><title>${escXml(day.date)}: ${count} contribution(s)</title>` +
           `<polygon points="${pLeft}" fill="${colors.left}" />` +
           `<polygon points="${pRight}" fill="${colors.right}" />` +
           `<polygon points="${pTop}" fill="${colors.top}" stroke="${colors.stroke}" stroke-width="0.4" />` +
@@ -284,13 +286,13 @@ function renderCommitsSvg(stats) {
       const barW = Math.round(trackW * fillRatio);
       return `
   <g>
-    <rect x="${x.toFixed(1)}" y="${cardsY}" width="${cardW.toFixed(1)}" height="${cardH}" rx="10" fill="#0b0718" fill-opacity="0.95" stroke="${isPrimary ? "#00f0ff" : "#7c3aed"}" stroke-opacity="${isPrimary ? "0.65" : "0.35"}" />
-    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 12}" width="46" height="20" rx="6" fill="${isPrimary ? "url(#neonGrad)" : "#1e1b4b"}" />
-    <text x="${(x + 37).toFixed(1)}" y="${cardsY + 26}" text-anchor="middle" fill="${isPrimary ? "#06020f" : "#e2e8f0"}" font-family="ui-monospace, monospace" font-size="11" font-weight="800">${yr.year}</text>
-    <text x="${(x + cardW - 14).toFixed(1)}" y="${cardsY + 26}" text-anchor="end" fill="${isPrimary ? "#00f0ff" : "#c084fc"}" font-family="ui-monospace, monospace" font-size="14" font-weight="800">${fmtNum(yr.totalContributions)}</text>
-    <text x="${(x + 14).toFixed(1)}" y="${cardsY + 49}" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">${fmtNum(yr.commits)} commits · ${fmtNum(yr.prs)} PRs · ${yr.activeDays}d active</text>
-    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 62}" width="${trackW.toFixed(1)}" height="6" rx="3" fill="#171330" />
-    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 62}" width="${barW}" height="6" rx="3" fill="url(#neonGrad)" />
+    <rect x="${x.toFixed(1)}" y="${cardsY}" width="${cardW.toFixed(1)}" height="${cardH}" rx="10" fill="#161b22" stroke="${isPrimary ? "#238636" : "#30363d"}" />
+    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 12}" width="46" height="20" rx="6" fill="${isPrimary ? "#238636" : "#21262d"}" />
+    <text x="${(x + 37).toFixed(1)}" y="${cardsY + 26}" text-anchor="middle" fill="${isPrimary ? "#ffffff" : "#cbd5e1"}" font-family="ui-monospace, monospace" font-size="11" font-weight="700">${yr.year}</text>
+    <text x="${(x + cardW - 14).toFixed(1)}" y="${cardsY + 26}" text-anchor="end" fill="${isPrimary ? "#39d353" : "#e2e8f0"}" font-family="ui-monospace, monospace" font-size="14" font-weight="800">${fmtNum(yr.totalContributions)}</text>
+    <text x="${(x + 14).toFixed(1)}" y="${cardsY + 49}" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10.5">${fmtNum(yr.commits)} commits · ${fmtNum(yr.prs)} PRs · ${yr.activeDays}d active</text>
+    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 62}" width="${trackW.toFixed(1)}" height="6" rx="3" fill="#0d1117" />
+    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 62}" width="${barW}" height="6" rx="3" fill="${isPrimary ? "#39d353" : "#38bdf8"}" />
   </g>`;
     })
     .join("");
@@ -303,95 +305,78 @@ function renderCommitsSvg(stats) {
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">
   <defs>
-    <linearGradient id="neonGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" />
-      <stop offset="50%" stop-color="#a855f7" />
-      <stop offset="100%" stop-color="#ff007f" />
+    <linearGradient id="emeraldGrad" x1="0%" y1="0%" x2="100%" y2="0%">
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="60%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#f59e0b" />
     </linearGradient>
-    <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#ff007f" stop-opacity="0" />
-    </linearGradient>
-    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="0.9" fill="#a855f7" fill-opacity="0.16" />
+    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#8b949e" fill-opacity="0.14" />
     </pattern>
-    <filter id="orbBlur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="46" />
-    </filter>
-    <filter id="cyanIsoGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="1.8" result="b" />
-      <feMerge>
-        <feMergeNode in="b" />
-        <feMergeNode in="SourceGraphic" />
-      </feMerge>
-    </filter>
+    <radialGradient id="topGlow" cx="50%" cy="15%" r="60%">
+      <stop offset="0%" stop-color="#10b981" stop-opacity="0.12" />
+      <stop offset="100%" stop-color="#0d1117" stop-opacity="0" />
+    </radialGradient>
     <clipPath id="cardClip">
-      <rect x="0" y="0" width="${width}" height="${height}" rx="14" />
+      <rect x="0" y="0" width="${width}" height="${height}" rx="12" />
     </clipPath>
   </defs>
   <style>
     @keyframes towerGlow {
-      0%, 100% { opacity: 0.86; }
+      0%, 100% { opacity: 0.88; }
       50% { opacity: 1; }
-    }
-    @keyframes orbFloat {
-      0%, 100% { opacity: 0.24; }
-      50% { opacity: 0.44; }
     }
     @keyframes sweep {
       0% { transform: translateX(-220px); }
       100% { transform: translateX(960px); }
     }
-    .orb { animation: orbFloat 5.5s ease-in-out infinite; }
-    .sheen { animation: sweep 5s linear infinite; }
+    .sheen { animation: sweep 5.5s linear infinite; }
     ${waveRules}
   </style>
 
   <g clip-path="url(#cardClip)">
-    <rect width="${width}" height="${height}" fill="#06020f" />
+    <rect width="${width}" height="${height}" fill="#0d1117" />
     <rect width="${width}" height="${height}" fill="url(#dotGrid)" />
-    <circle cx="140" cy="95" r="150" fill="#a855f7" filter="url(#orbBlur)" class="orb" />
-    <circle cx="710" cy="260" r="160" fill="#00f0ff" filter="url(#orbBlur)" class="orb" />
-    <rect x="0" y="0" width="${width}" height="3" fill="url(#neonGrad)" />
-    <rect x="0" y="0" width="180" height="3" fill="url(#sheenGrad)" class="sheen" />
+    <rect width="${width}" height="${height}" fill="url(#topGlow)" />
+    <rect x="0" y="0" width="${width}" height="2.5" fill="url(#emeraldGrad)" />
+    <rect x="0" y="0" width="160" height="2.5" fill="#ffffff" fill-opacity="0.35" class="sheen" />
   </g>
-  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="none" stroke="#a855f7" stroke-opacity="0.55" />
+  <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="12" fill="none" stroke="#30363d" />
 
-  <text x="26" y="34" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="800">3D Isometric Commit Skyline</text>
-  <rect x="278" y="18" width="54" height="20" rx="10" fill="#091f2c" stroke="#00f0ff" stroke-opacity="0.7" />
-  <circle cx="290" cy="28" r="3.5" fill="#00f0ff">
+  <text x="26" y="34" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="700">3D Isometric Commit Skyline</text>
+  <rect x="308" y="18" width="54" height="20" rx="10" fill="#12261e" stroke="#238636" />
+  <circle cx="320" cy="28" r="3.5" fill="#39d353">
     <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite" />
   </circle>
-  <text x="299" y="32" fill="#00f0ff" font-family="ui-monospace, monospace" font-size="10" font-weight="700">LIVE</text>
-  <text x="26" y="55" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">All-time ${fmtNum(stats.allTimeContributions)} contributions (${years[years.length - 1]?.year ?? ""}–${years[0]?.year ?? ""}) · Peak ${fmtNum(stats.allTimePeakCount)}/day (${escXml(fmtDateLabel(stats.allTimePeakDate))})</text>
+  <text x="329" y="32" fill="#39d353" font-family="ui-monospace, monospace" font-size="10" font-weight="700">LIVE</text>
+  <text x="26" y="55" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11.5">All-time ${fmtNum(stats.allTimeContributions)} contributions (${years[years.length - 1]?.year ?? ""}–${years[0]?.year ?? ""}) · Peak ${fmtNum(stats.allTimePeakCount)}/day (${escXml(fmtDateLabel(stats.allTimePeakDate))})</text>
 
-  <rect x="${width - 234}" y="19" width="210" height="28" rx="8" fill="#120b24" stroke="#a855f7" stroke-opacity="0.45" />
-  <text x="${width - 129}" y="37" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">${fmtNum(stats.mergedPrCount)} Merged PRs · ${stats.streak.current}d Streak</text>
+  <rect x="${width - 234}" y="19" width="210" height="28" rx="8" fill="#161b22" stroke="#30363d" />
+  <text x="${width - 129}" y="37" text-anchor="middle" fill="#e6edf3" font-family="ui-monospace, monospace" font-size="11" font-weight="600">${fmtNum(stats.mergedPrCount)} Merged PRs · ${stats.streak.current}d Streak</text>
 
   ${prisms.join("")}
   ${yearCards}
 
-  <text x="26" y="${height - 14}" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Isometric 53-week skyline + yearwise totals · Auto-updated daily (${escXml(stats.updatedDate)})</text>
-  <text x="${width - 24}" y="${height - 14}" text-anchor="end" fill="#00f0ff" font-family="ui-monospace, monospace" font-size="10">Interactive Explorer ↗ aaryanvyas.github.io</text>
+  <text x="26" y="${height - 14}" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Isometric 53-week skyline (gold peaks = high-output days) · Updated ${escXml(stats.updatedDate)}</text>
+  <text x="${width - 24}" y="${height - 14}" text-anchor="end" fill="#38bdf8" font-family="ui-monospace, monospace" font-size="10">Interactive Explorer ↗ aaryanvyas.github.io</text>
 </svg>
 `;
 }
 
 function renderOverviewSvg(stats) {
   const rows = [
-    { label: "Total Stars Earned", value: fmtNum(stats.totalStars), color: "#00f0ff" },
-    { label: "Merged Pull Requests", value: fmtNum(stats.mergedPrCount), color: "#ff007f" },
-    { label: "All-Time Contributions", value: fmtNum(stats.allTimeContributions), color: "#a855f7" },
-    { label: "12m Commits / PRs / Reviews", value: `${fmtNum(stats.commits)} / ${fmtNum(stats.prs)} / ${fmtNum(stats.reviews)}`, color: "#34d399" },
-    { label: "Public Source Repos", value: `${fmtNum(stats.publicRepos)} repos`, color: "#e2e8f0" },
+    { label: "Total Stars Earned", value: fmtNum(stats.totalStars), color: "#fbbf24" },
+    { label: "Merged Pull Requests", value: fmtNum(stats.mergedPrCount), color: "#38bdf8" },
+    { label: "All-Time Contributions", value: fmtNum(stats.allTimeContributions), color: "#39d353" },
+    { label: "12m Commits / PRs / Reviews", value: `${fmtNum(stats.commits)} / ${fmtNum(stats.prs)} / ${fmtNum(stats.reviews)}`, color: "#cbd5e1" },
+    { label: "Public Source Repos", value: `${fmtNum(stats.publicRepos)} repos`, color: "#e6edf3" },
   ];
 
   const rowsMarkup = rows
     .map((r, i) => {
       const y = 78 + i * 28;
       return `
-  <text x="24" y="${y}" fill="#94a3b8" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">${escXml(r.label)}</text>
+  <text x="24" y="${y}" fill="#8b949e" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">${escXml(r.label)}</text>
   <text x="391" y="${y}" text-anchor="end" fill="${r.color}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="13" font-weight="700">${escXml(r.value)}</text>`;
     })
     .join("");
@@ -399,36 +384,22 @@ function renderOverviewSvg(stats) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 230" width="415" height="230">
   <defs>
     <linearGradient id="accent" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" />
-      <stop offset="50%" stop-color="#a855f7" />
-      <stop offset="100%" stop-color="#ff007f" />
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="60%" stop-color="#38bdf8" />
+      <stop offset="100%" stop-color="#f59e0b" />
     </linearGradient>
-    <linearGradient id="sheenOv" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ffffff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.7" />
-      <stop offset="100%" stop-color="#ffffff" stop-opacity="0" />
-    </linearGradient>
-    <filter id="glowOv" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="30" />
-    </filter>
     <clipPath id="clipOv"><rect width="415" height="230" rx="12" /></clipPath>
   </defs>
-  <style>
-    @keyframes sweepOv { 0% { transform: translateX(-140px); } 100% { transform: translateX(480px); } }
-    .sheenOv { animation: sweepOv 4.8s linear infinite; }
-  </style>
   <g clip-path="url(#clipOv)">
-    <rect width="415" height="230" fill="#06020f" />
-    <circle cx="350" cy="30" r="80" fill="#a855f7" opacity="0.22" filter="url(#glowOv)" />
-    <rect x="0" y="0" width="415" height="3" fill="url(#accent)" />
-    <rect x="0" y="0" width="120" height="3" fill="url(#sheenOv)" class="sheenOv" />
+    <rect width="415" height="230" fill="#0d1117" />
+    <rect x="0" y="0" width="415" height="2.5" fill="url(#accent)" />
   </g>
-  <rect x="0.5" y="0.5" width="414" height="229" rx="12" fill="none" stroke="#a855f7" stroke-opacity="0.6" />
-  <text x="24" y="34" fill="#00f0ff" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">${escXml(USERNAME)}&apos;s GitHub Stats</text>
-  <text x="391" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">Updated ${escXml(stats.updatedDate)}</text>
-  <line x1="24" y1="48" x2="391" y2="48" stroke="#a855f7" stroke-opacity="0.25" />
+  <rect x="0.5" y="0.5" width="414" height="229" rx="12" fill="none" stroke="#30363d" />
+  <text x="24" y="34" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">${escXml(USERNAME)}&apos;s GitHub Stats</text>
+  <text x="391" y="34" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Updated ${escXml(stats.updatedDate)}</text>
+  <line x1="24" y1="48" x2="391" y2="48" stroke="#21262d" />
   ${rowsMarkup}
-  <text x="24" y="214" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Synced daily via GitHub Actions • Followers: ${fmtNum(stats.followers)} • Forks: ${fmtNum(stats.totalForks)}</text>
+  <text x="24" y="214" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Synced daily via GitHub Actions • Followers: ${fmtNum(stats.followers)} • Forks: ${fmtNum(stats.totalForks)}</text>
 </svg>
 `;
 }
@@ -457,17 +428,17 @@ function renderLanguagesSvg(languages, updatedDate) {
       const pct = ((lang.size / totalBytes) * 100).toFixed(1);
       return `
   <circle cx="${x + 5}" cy="${y - 4}" r="5" fill="${escXml(lang.color)}" />
-  <text x="${x + 17}" y="${y}" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">${escXml(lang.name)}</text>
-  <text x="${x + 172}" y="${y}" text-anchor="end" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="12">${pct}%</text>`;
+  <text x="${x + 17}" y="${y}" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">${escXml(lang.name)}</text>
+  <text x="${x + 172}" y="${y}" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">${pct}%</text>`;
     })
     .join("");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 415 230" width="415" height="230">
   <defs>
     <linearGradient id="accentLang" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#ff007f" />
-      <stop offset="50%" stop-color="#a855f7" />
-      <stop offset="100%" stop-color="#00f0ff" />
+      <stop offset="0%" stop-color="#38bdf8" />
+      <stop offset="55%" stop-color="#10b981" />
+      <stop offset="100%" stop-color="#f59e0b" />
     </linearGradient>
     <clipPath id="barClip">
       <rect x="24" y="60" width="367" height="10" rx="5" />
@@ -475,23 +446,19 @@ function renderLanguagesSvg(languages, updatedDate) {
     <clipPath id="cardLangClip">
       <rect width="415" height="230" rx="12" />
     </clipPath>
-    <filter id="glowLang" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="30" />
-    </filter>
   </defs>
   <g clip-path="url(#cardLangClip)">
-    <rect width="415" height="230" fill="#06020f" />
-    <circle cx="65" cy="195" r="75" fill="#00f0ff" opacity="0.16" filter="url(#glowLang)" />
-    <rect x="0" y="0" width="415" height="3" fill="url(#accentLang)" />
+    <rect width="415" height="230" fill="#0d1117" />
+    <rect x="0" y="0" width="415" height="2.5" fill="url(#accentLang)" />
   </g>
-  <rect x="0.5" y="0.5" width="414" height="229" rx="12" fill="none" stroke="#a855f7" stroke-opacity="0.6" />
-  <text x="24" y="34" fill="#00f0ff" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Top Languages</text>
-  <text x="391" y="34" text-anchor="end" fill="#64748b" font-family="ui-monospace, monospace" font-size="11">Across source repos</text>
+  <rect x="0.5" y="0.5" width="414" height="229" rx="12" fill="none" stroke="#30363d" />
+  <text x="24" y="34" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Top Languages</text>
+  <text x="391" y="34" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Across source repos</text>
   <g clip-path="url(#barClip)">
     ${segments}
   </g>
   ${legend}
-  <text x="24" y="214" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Computed from repository byte counts • Updated ${escXml(updatedDate)}</text>
+  <text x="24" y="214" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Computed from repository byte counts • Updated ${escXml(updatedDate)}</text>
 </svg>
 `;
 }
@@ -500,35 +467,35 @@ function renderStreakSvg(stats) {
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 850 155" width="850" height="155">
   <defs>
     <linearGradient id="accentStreak" x1="0%" y1="0%" x2="100%" y2="0%">
-      <stop offset="0%" stop-color="#00f0ff" />
-      <stop offset="50%" stop-color="#a855f7" />
-      <stop offset="100%" stop-color="#ff007f" />
+      <stop offset="0%" stop-color="#10b981" />
+      <stop offset="50%" stop-color="#f59e0b" />
+      <stop offset="100%" stop-color="#38bdf8" />
     </linearGradient>
   </defs>
-  <rect x="0.5" y="0.5" width="849" height="154" rx="12" fill="#06020f" stroke="#a855f7" stroke-opacity="0.6" />
-  <rect x="0" y="0" width="850" height="3" rx="2" fill="url(#accentStreak)" />
+  <rect x="0.5" y="0.5" width="849" height="154" rx="12" fill="#0d1117" stroke="#30363d" />
+  <rect x="0" y="0" width="850" height="2.5" rx="2" fill="url(#accentStreak)" />
 
-  <text x="142" y="54" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="800">${fmtNum(stats.allTimeContributions)}</text>
-  <text x="142" y="84" text-anchor="middle" fill="#a855f7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">All-Time Contributions</text>
-  <text x="142" y="108" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">${stats.yearlyCalendars[stats.yearlyCalendars.length - 1]?.year ?? ""} – ${stats.yearlyCalendars[0]?.year ?? ""}</text>
+  <text x="142" y="54" text-anchor="middle" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="800">${fmtNum(stats.allTimeContributions)}</text>
+  <text x="142" y="84" text-anchor="middle" fill="#38bdf8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">All-Time Contributions</text>
+  <text x="142" y="108" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">${stats.yearlyCalendars[stats.yearlyCalendars.length - 1]?.year ?? ""} – ${stats.yearlyCalendars[0]?.year ?? ""}</text>
 
-  <line x1="283" y1="24" x2="283" y2="130" stroke="#a855f7" stroke-opacity="0.28" />
+  <line x1="283" y1="24" x2="283" y2="130" stroke="#21262d" />
 
-  <circle cx="425" cy="48" r="24" fill="none" stroke="#ff007f" stroke-width="2.5" stroke-opacity="0.75">
+  <circle cx="425" cy="48" r="24" fill="none" stroke="#f59e0b" stroke-width="2.5" stroke-opacity="0.8">
     <animate attributeName="r" values="23;26;23" dur="2.8s" repeatCount="indefinite" />
     <animate attributeName="stroke-opacity" values="0.9;0.4;0.9" dur="2.8s" repeatCount="indefinite" />
   </circle>
-  <text x="425" y="56" text-anchor="middle" fill="#00f0ff" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">${fmtNum(stats.streak.current)}</text>
-  <text x="425" y="92" text-anchor="middle" fill="#ff007f" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Current Streak (Days)</text>
-  <text x="425" y="114" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">${escXml(stats.streak.currentRange)}</text>
+  <text x="425" y="56" text-anchor="middle" fill="#fbbf24" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="24" font-weight="800">${fmtNum(stats.streak.current)}</text>
+  <text x="425" y="92" text-anchor="middle" fill="#f59e0b" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="700">Current Streak (Days)</text>
+  <text x="425" y="114" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">${escXml(stats.streak.currentRange)}</text>
 
-  <line x1="566" y1="24" x2="566" y2="130" stroke="#a855f7" stroke-opacity="0.28" />
+  <line x1="566" y1="24" x2="566" y2="130" stroke="#21262d" />
 
-  <text x="708" y="54" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="800">${fmtNum(stats.streak.longest)}</text>
-  <text x="708" y="84" text-anchor="middle" fill="#a855f7" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Longest Streak (Days)</text>
-  <text x="708" y="108" text-anchor="middle" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">${escXml(stats.streak.longestRange)}</text>
+  <text x="708" y="54" text-anchor="middle" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="800">${fmtNum(stats.streak.longest)}</text>
+  <text x="708" y="84" text-anchor="middle" fill="#39d353" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Longest Streak (Days)</text>
+  <text x="708" y="108" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">${escXml(stats.streak.longestRange)}</text>
 
-  <text x="425" y="140" text-anchor="middle" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Automated daily refresh at 00:30 UTC • Updated ${escXml(stats.updatedDate)}</text>
+  <text x="425" y="140" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Automated daily refresh at 00:30 UTC • Updated ${escXml(stats.updatedDate)}</text>
 </svg>
 `;
 }
