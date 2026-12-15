@@ -144,22 +144,22 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 778,
-  "allTimeContributions": 782,
+  "totalContributions": 775,
+  "allTimeContributions": 785,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 670,
+  "commits": 667,
   "prs": 55,
   "reviews": 0,
   "languages": [
     {
       "name": "TypeScript",
-      "size": 345629,
+      "size": 362084,
       "color": "#3178c6"
     },
     {
       "name": "JavaScript",
-      "size": 263887,
+      "size": 277070,
       "color": "#f1e05a"
     },
     {
@@ -1887,10 +1887,6 @@
         {
           "date": "2026-12-15",
           "contributionCount": 16
-        },
-        {
-          "date": "2026-12-16",
-          "contributionCount": 3
         }
       ]
     }
@@ -1898,8 +1894,8 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 778,
-      "commits": 670,
+      "totalContributions": 781,
+      "commits": 673,
       "prs": 55,
       "issues": 10,
       "reviews": 0,
@@ -3507,7 +3503,7 @@
             },
             {
               "date": "2026-12-16",
-              "contributionCount": 3
+              "contributionCount": 6
             },
             {
               "date": "2026-12-17",

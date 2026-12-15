@@ -20,26 +20,26 @@
   <text x="24" y="34" fill="#f0f6fc" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="16" font-weight="700">Top Languages</text>
   <text x="391" y="34" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Across source repos</text>
   <g clip-path="url(#barClip)">
-    <rect x="24.0" y="60" width="113.7" height="10" fill="#3178c6" /><rect x="137.7" y="60" width="86.8" height="10" fill="#f1e05a" /><rect x="224.5" y="60" width="59.1" height="10" fill="#3572A5" /><rect x="283.6" y="60" width="41.6" height="10" fill="#663399" /><rect x="325.2" y="60" width="38.8" height="10" fill="#e34c26" /><rect x="364.0" y="60" width="27.0" height="10" fill="#f34b7d" />
+    <rect x="24.0" y="60" width="116.0" height="10" fill="#3178c6" /><rect x="140.0" y="60" width="88.8" height="10" fill="#f1e05a" /><rect x="228.8" y="60" width="57.6" height="10" fill="#3572A5" /><rect x="286.4" y="60" width="40.5" height="10" fill="#663399" /><rect x="326.9" y="60" width="37.8" height="10" fill="#e34c26" /><rect x="364.7" y="60" width="26.3" height="10" fill="#f34b7d" />
   </g>
   
   <circle cx="29" cy="100" r="5" fill="#3178c6" />
   <text x="41" y="104" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">TypeScript</text>
-  <text x="196" y="104" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">31.0%</text>
+  <text x="196" y="104" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">31.6%</text>
   <circle cx="219" cy="100" r="5" fill="#f1e05a" />
   <text x="231" y="104" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">JavaScript</text>
-  <text x="386" y="104" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">23.7%</text>
+  <text x="386" y="104" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">24.2%</text>
   <circle cx="29" cy="134" r="5" fill="#3572A5" />
   <text x="41" y="138" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">Python</text>
-  <text x="196" y="138" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">16.1%</text>
+  <text x="196" y="138" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">15.7%</text>
   <circle cx="219" cy="134" r="5" fill="#663399" />
   <text x="231" y="138" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">CSS</text>
-  <text x="386" y="138" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">11.3%</text>
+  <text x="386" y="138" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">11.0%</text>
   <circle cx="29" cy="168" r="5" fill="#e34c26" />
   <text x="41" y="172" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">HTML</text>
-  <text x="196" y="172" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">10.6%</text>
+  <text x="196" y="172" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">10.3%</text>
   <circle cx="219" cy="168" r="5" fill="#f34b7d" />
   <text x="231" y="172" fill="#e6edf3" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="13">C++</text>
-  <text x="386" y="172" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">7.4%</text>
+  <text x="386" y="172" text-anchor="end" fill="#8b949e" font-family="ui-monospace, monospace" font-size="12">7.2%</text>
   <text x="24" y="214" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Computed from repository byte counts • Updated 2026-12-15</text>
 </svg>
