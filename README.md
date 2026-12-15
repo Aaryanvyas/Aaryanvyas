@@ -16,6 +16,7 @@
   <p align="center">
     <a href="https://github.com/Aaryanvyas"><img src="https://img.shields.io/github/followers/Aaryanvyas?label=Followers&style=flat-square&color=a855f7&logo=github" alt="GitHub followers" /></a>
     <a href="https://github.com/Aaryanvyas"><img src="https://img.shields.io/github/stars/Aaryanvyas?label=Total%20Stars&style=flat-square&color=00f0ff&logo=git" alt="GitHub stars" /></a>
+    <a href="https://aaryanvyas.github.io/"><img src="https://img.shields.io/badge/Interactive_Profile-ReactBits_Live-00f0ff?style=flat-square&logo=react&logoColor=06020f" alt="Interactive ReactBits Profile" /></a>
     <a href="mailto:aryanvyas456@gmail.com"><img src="https://img.shields.io/badge/Contact-Email-ff007f?style=flat-square&logo=gmail&logoColor=white" alt="Email Aaryan" /></a>
   </p>
 </div>
@@ -83,7 +84,7 @@ const developer = {
 | **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
 | **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
 
-- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->37+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
+- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->44+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
 
 ---
 
@@ -104,18 +105,27 @@ const developer = {
         <img src="./metrics-streak.svg" width="850" alt="Aaryan's Commit Streak" />
       </td>
     </tr>
+    <tr>
+      <td colspan="2" align="center" style="border: none; padding-top: 12px;">
+        <a href="https://aaryanvyas.github.io/">
+          <img src="./metrics-commits.svg" width="850" alt="Aaryan's Yearwise Animated Commit Matrix" />
+        </a>
+        <br/>
+        <sub>Click the Yearwise Commit Matrix above to open the <a href="https://aaryanvyas.github.io/">interactive ReactBits Commit Explorer</a> (filter by year, inspect daily counts &amp; 3D pulse views).</sub>
+      </td>
+    </tr>
   </table>
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-14):** **37** merged PRs • **750** contributions (12m) • **11d** active streak (**27d** best) • **16** public repos • Top stack: JavaScript, Python, TypeScript, CSS
+- **Latest Snapshot (2026-12-15):** **44** merged PRs • **776** total contributions (2024–2026) • **12d** active streak (**27d** best) • **17** public repos • Top stack: JavaScript, TypeScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
+- [`xukobong/nodedots#51`](https://github.com/xukobong/nodedots/pull/51) — fix(engine): respect Next.js pageExtensions for route files
+- [`srpadmanabhuni/agentest#902`](https://github.com/srpadmanabhuni/agentest/pull/902) — test(t6-008): add pass/fail trace pair for late constraint retention
+- [`xukobong/nodedots#49`](https://github.com/xukobong/nodedots/pull/49) — fix(engine): resolve effective exports across nested star barrels
 - [`xukobong/nodedots#47`](https://github.com/xukobong/nodedots/pull/47) — fix(engine): keep partly-resolved star barrels uncertain
 - [`BakaryGibba/oss-issue-radar#87`](https://github.com/BakaryGibba/oss-issue-radar/pull/87) — test: cover contribution_rules() claim and AI policy rules
-- [`xukobong/nodedots#46`](https://github.com/xukobong/nodedots/pull/46) — fix(engine): ignore default export removal through star barrels
-- [`lingdojo/kana-dojo#35481`](https://github.com/lingdojo/kana-dojo/pull/35481) — content: add new japanese proverb
-- [`aniru-dh21/snap-validate#99`](https://github.com/aniru-dh21/snap-validate/pull/99) — docs: document and test out-of-order async validation
 <!-- RECENT_PRS:END -->
 
 ---
