@@ -108,17 +108,27 @@ const developer = {
     <tr>
       <td colspan="2" align="center" style="border: none; padding-top: 12px;">
         <a href="https://aaryanvyas.github.io/">
-          <img src="./metrics-commits.svg" width="850" alt="Aaryan's Yearwise Animated Commit Matrix" />
+          <img src="./metrics-commits.svg" width="850" alt="Aaryan's 3D Isometric Commit Skyline" />
+        </a>
+      </td>
+    </tr>
+    <tr>
+      <td colspan="2" align="center" style="border: none; padding-top: 10px;">
+        <picture>
+          <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Aaryanvyas/Aaryanvyas/output/github-snake-dark.svg" />
+          <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Aaryanvyas/Aaryanvyas/output/github-snake.svg" />
+          <img src="https://raw.githubusercontent.com/Aaryanvyas/Aaryanvyas/output/github-snake-dark.svg" width="850" alt="Cyber-neon snake eating GitHub contributions" />
+        </picture>
         </a>
         <br/>
-        <sub>Click the Yearwise Commit Matrix above to open the <a href="https://aaryanvyas.github.io/">interactive ReactBits Commit Explorer</a> (filter by year, inspect daily counts &amp; 3D pulse views).</sub>
+        <sub>Explore the <a href="https://aaryanvyas.github.io/">interactive ReactBits Commit Explorer</a> (live 3D Isometric Skyline, Cyber Snake replay &amp; yearwise telemetry).</sub>
       </td>
     </tr>
   </table>
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-15):** **44** merged PRs • **776** total contributions (2024–2026) • **12d** active streak (**27d** best) • **17** public repos • Top stack: JavaScript, TypeScript, Python, CSS
+- **Latest Snapshot (2026-12-15):** **44** merged PRs • **779** total contributions (2024–2026) • **12d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
 - [`xukobong/nodedots#51`](https://github.com/xukobong/nodedots/pull/51) — fix(engine): respect Next.js pageExtensions for route files
@@ -131,6 +141,6 @@ const developer = {
 ---
 
 <div align="center">
-  <p><i>Made with 💜 and GitHub Aura principles. Visitors to this page see pure neon magic.</i></p>
-  <a href="https://github.com/Aaryanvyas"><img src="https://komarev.com/normal-badge.png?id=Aaryanvyas&color=a855f7&style=flat-square" alt="Profile Views" /></a>
+  <p><i>Built with neon precision, animated telemetry, and open-source momentum.</i></p>
+
 </div>

@@ -208,106 +208,98 @@ function heatLevel(count, maxCount) {
   return 4;
 }
 
-const HEAT_COLORS = {
-  0: { fill: "#131129", stroke: "#221e42", opacity: "0.9" },
-  1: { fill: "#3b1d6e", stroke: "#5b21b6", opacity: "1" },
-  2: { fill: "#7c3aed", stroke: "#8b5cf6", opacity: "1" },
-  3: { fill: "#d946ef", stroke: "#e879f9", opacity: "1" },
-  4: { fill: "#00f0ff", stroke: "#67e8f9", opacity: "1" },
+const ISO_PALETTE = {
+  0: { top: "#191536", left: "#110e26", right: "#0c0a1c", stroke: "#292352" },
+  1: { top: "#6d28d9", left: "#4c1d95", right: "#3b0764", stroke: "#8b5cf6" },
+  2: { top: "#a855f7", left: "#7e22ce", right: "#581c87", stroke: "#c084fc" },
+  3: { top: "#f472b6", left: "#db2777", right: "#9d174d", stroke: "#f9a8d4" },
+  4: { top: "#22d3ee", left: "#06b6d4", right: "#0e7490", stroke: "#a5f3fc" },
 };
 
 function renderCommitsSvg(stats) {
   const width = 850;
-  const headerH = 84;
-  const cardPadX = 24;
-  const panelW = width - cardPadX * 2;
-  const cell = 10.5;
-  const gap = 2.8;
-  const step = cell + gap;
-  const gridLeft = cardPadX + 18;
-  const yearPanelH = 152;
-  const yearGap = 14;
   const years = stats.yearlyCalendars;
-  const footerH = 44;
-  const height = headerH + years.length * yearPanelH + Math.max(0, years.length - 1) * yearGap + footerH;
+  const rollingWeeks = (stats.rollingWeeks ?? []).slice(-53);
   const maxYearTotal = Math.max(...years.map((y) => y.totalContributions), 1);
+  const rollingMax = Math.max(
+    ...rollingWeeks.flatMap((w) => (w.contributionDays ?? []).map((d) => d.contributionCount)),
+    1,
+  );
 
-  const monthNames = ["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec"];
-  const waveRules = Array.from({ length: 8 }, (_, idx) => {
-    const delay = (idx * 0.28).toFixed(2);
-    return `.w${idx} { animation: tileWave 3.2s ease-in-out ${delay}s infinite; }`;
-  }).join("\n    ");
+  // Isometric 3D grid geometry centered around (425, 165)
+  const dx = 6.75;
+  const dy = 3.55;
+  const cols = rollingWeeks.length || 53;
+  const rows = 7;
+  const originX = 425 - ((cols - 1 - (rows - 1)) * dx) / 2;
+  const originY = 188 - ((cols - 1 + (rows - 1)) * dy) / 2;
 
-  const yearSections = years
-    .map((yr, yrIdx) => {
-      const top = headerH + yrIdx * (yearPanelH + yearGap);
-      const isCurrentYear = yrIdx === 0;
-      const barMaxW = 190;
-      const barW = Math.max(12, Math.round((yr.totalContributions / maxYearTotal) * barMaxW));
+  const prisms = [];
+  for (let col = 0; col < rollingWeeks.length; col += 1) {
+    const days = rollingWeeks[col].contributionDays ?? [];
+    for (const day of days) {
+      const row = new Date(`${day.date}T00:00:00Z`).getUTCDay();
+      const count = day.contributionCount;
+      const level = heatLevel(count, rollingMax);
+      const colors = ISO_PALETTE[level];
+      const cx = originX + (col - row) * dx;
+      const cy = originY + (col + row) * dy;
+      const h =
+        count <= 0
+          ? 3
+          : Math.min(48, Math.max(7, Math.round(7 + Math.sqrt(count / rollingMax) * 41)));
 
-      const weeks = yr.weeks.slice(-53);
-      const seenMonths = new Set();
-      const monthLabels = [];
-      const tiles = [];
+      const topY = cy - h;
+      const pTop = `${cx.toFixed(1)},${(topY - dy).toFixed(1)} ${(cx + dx).toFixed(1)},${topY.toFixed(1)} ${cx.toFixed(1)},${(topY + dy).toFixed(1)} ${(cx - dx).toFixed(1)},${topY.toFixed(1)}`;
+      const pLeft = `${(cx - dx).toFixed(1)},${topY.toFixed(1)} ${cx.toFixed(1)},${(topY + dy).toFixed(1)} ${cx.toFixed(1)},${(cy + dy).toFixed(1)} ${(cx - dx).toFixed(1)},${cy.toFixed(1)}`;
+      const pRight = `${cx.toFixed(1)},${(topY + dy).toFixed(1)} ${(cx + dx).toFixed(1)},${topY.toFixed(1)} ${(cx + dx).toFixed(1)},${cy.toFixed(1)} ${cx.toFixed(1)},${(cy + dy).toFixed(1)}`;
 
-      weeks.forEach((week, colIdx) => {
-        const x = gridLeft + colIdx * step;
-        const days = week.contributionDays ?? [];
-        const firstDay = days[0];
-        if (firstDay) {
-          const m = Number(firstDay.date.slice(5, 7)) - 1;
-          const label = monthNames[m];
-          if (label && !seenMonths.has(label) && colIdx < weeks.length - 1) {
-            seenMonths.add(label);
-            monthLabels.push(
-              `<text x="${x.toFixed(1)}" y="${top + 48}" fill="#64748b" font-family="ui-monospace, monospace" font-size="9.5">${label}</text>`,
-            );
-          }
-        }
+      const cls = level > 0 ? ` class="t${col % 8}"` : "";
+      const glow = level === 4 ? ' filter="url(#cyanIsoGlow)"' : "";
+      prisms.push(
+        `<g${cls}${glow}><title>${escXml(day.date)}: ${count} contribution(s)</title>` +
+          `<polygon points="${pLeft}" fill="${colors.left}" />` +
+          `<polygon points="${pRight}" fill="${colors.right}" />` +
+          `<polygon points="${pTop}" fill="${colors.top}" stroke="${colors.stroke}" stroke-width="0.4" />` +
+          `</g>`,
+      );
+    }
+  }
 
-        days.forEach((day) => {
-          const weekday = new Date(`${day.date}T00:00:00Z`).getUTCDay();
-          const y = top + 55 + weekday * step;
-          const level = heatLevel(day.contributionCount, yr.maxDayCount);
-          const palette = HEAT_COLORS[level];
-          const cls = level > 0 ? `class="w${colIdx % 8}"` : "";
-          const glow = level === 4 ? ' filter="url(#cyanTileGlow)"' : "";
-          tiles.push(
-            `<rect x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${cell}" height="${cell}" rx="2.5" fill="${palette.fill}" fill-opacity="${palette.opacity}" stroke="${palette.stroke}" stroke-width="0.6" ${cls}${glow}><title>${escXml(day.date)}: ${day.contributionCount} contribution(s)</title></rect>`,
-          );
-        });
-      });
+  // Yearwise Bento Cards row below 3D Skyline
+  const displayedYears = years.slice(0, 4);
+  const cardsY = 330;
+  const cardH = 84;
+  const padX = 24;
+  const cardGap = 12;
+  const totalInnerW = width - padX * 2;
+  const cardW = (totalInnerW - cardGap * Math.max(0, displayedYears.length - 1)) / Math.max(1, displayedYears.length);
 
-      const yearBadgeFill = isCurrentYear ? "url(#neonGrad)" : "#1e1b4b";
-      const yearBadgeStroke = isCurrentYear ? "#00f0ff" : "#6d28d9";
-      const yearTextFill = isCurrentYear ? "#06020f" : "#e2e8f0";
-
+  const yearCards = displayedYears
+    .map((yr, idx) => {
+      const x = padX + idx * (cardW + cardGap);
+      const isPrimary = idx === 0;
+      const fillRatio = Math.max(0.06, yr.totalContributions / maxYearTotal);
+      const trackW = cardW - 28;
+      const barW = Math.round(trackW * fillRatio);
       return `
   <g>
-    <rect x="${cardPadX}" y="${top}" width="${panelW}" height="${yearPanelH}" rx="12" fill="#0b0718" fill-opacity="0.92" stroke="${isCurrentYear ? "#00f0ff" : "#a855f7"}" stroke-opacity="${isCurrentYear ? "0.45" : "0.28"}" />
-    <rect x="${cardPadX + 14}" y="${top + 11}" width="58" height="22" rx="6" fill="${yearBadgeFill}" stroke="${yearBadgeStroke}" stroke-opacity="0.7" />
-    <text x="${cardPadX + 43}" y="${top + 26}" text-anchor="middle" fill="${yearTextFill}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="12" font-weight="800">${yr.year}</text>
-
-    <text x="${cardPadX + 84}" y="${top + 26}" fill="#e2e8f0" font-family="ui-sans-serif, system-ui, sans-serif" font-size="13" font-weight="700">${fmtNum(yr.totalContributions)} contributions</text>
-    <text x="${cardPadX + 235}" y="${top + 26}" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11">${fmtNum(yr.commits)} commits · ${fmtNum(yr.prs)} PRs · ${yr.activeDays} active days · peak ${yr.maxDayCount}/day</text>
-
-    <rect x="${width - cardPadX - barMaxW - 14}" y="${top + 18}" width="${barMaxW}" height="8" rx="4" fill="#171330" />
-    <rect x="${width - cardPadX - barMaxW - 14}" y="${top + 18}" width="${barW}" height="8" rx="4" fill="url(#neonGrad)" class="bar-pulse" />
-
-    ${monthLabels.join("")}
-    ${tiles.join("")}
+    <rect x="${x.toFixed(1)}" y="${cardsY}" width="${cardW.toFixed(1)}" height="${cardH}" rx="10" fill="#0b0718" fill-opacity="0.95" stroke="${isPrimary ? "#00f0ff" : "#7c3aed"}" stroke-opacity="${isPrimary ? "0.65" : "0.35"}" />
+    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 12}" width="46" height="20" rx="6" fill="${isPrimary ? "url(#neonGrad)" : "#1e1b4b"}" />
+    <text x="${(x + 37).toFixed(1)}" y="${cardsY + 26}" text-anchor="middle" fill="${isPrimary ? "#06020f" : "#e2e8f0"}" font-family="ui-monospace, monospace" font-size="11" font-weight="800">${yr.year}</text>
+    <text x="${(x + cardW - 14).toFixed(1)}" y="${cardsY + 26}" text-anchor="end" fill="${isPrimary ? "#00f0ff" : "#c084fc"}" font-family="ui-monospace, monospace" font-size="14" font-weight="800">${fmtNum(yr.totalContributions)}</text>
+    <text x="${(x + 14).toFixed(1)}" y="${cardsY + 49}" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="10.5">${fmtNum(yr.commits)} commits · ${fmtNum(yr.prs)} PRs · ${yr.activeDays}d active</text>
+    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 62}" width="${trackW.toFixed(1)}" height="6" rx="3" fill="#171330" />
+    <rect x="${(x + 14).toFixed(1)}" y="${cardsY + 62}" width="${barW}" height="6" rx="3" fill="url(#neonGrad)" />
   </g>`;
     })
     .join("");
 
-  const legendX = width - cardPadX - 132;
-  const legendY = height - 25;
-  const legendBoxes = [0, 1, 2, 3, 4]
-    .map(
-      (lvl, idx) =>
-        `<rect x="${legendX + 34 + idx * 14}" y="${legendY - 9}" width="10" height="10" rx="2.5" fill="${HEAT_COLORS[lvl].fill}" stroke="${HEAT_COLORS[lvl].stroke}" stroke-width="0.6" />`,
-    )
-    .join("");
+  const height = 452;
+  const waveRules = Array.from({ length: 8 }, (_, idx) => {
+    const delay = (idx * 0.35).toFixed(2);
+    return `.t${idx} { animation: towerGlow 3.6s ease-in-out ${delay}s infinite; }`;
+  }).join("\n    ");
 
   return `<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 ${width} ${height}" width="${width}" height="${height}">
   <defs>
@@ -318,17 +310,17 @@ function renderCommitsSvg(stats) {
     </linearGradient>
     <linearGradient id="sheenGrad" x1="0%" y1="0%" x2="100%" y2="0%">
       <stop offset="0%" stop-color="#00f0ff" stop-opacity="0" />
-      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.65" />
+      <stop offset="50%" stop-color="#ffffff" stop-opacity="0.7" />
       <stop offset="100%" stop-color="#ff007f" stop-opacity="0" />
     </linearGradient>
-    <pattern id="dotGrid" width="24" height="24" patternUnits="userSpaceOnUse">
-      <circle cx="2" cy="2" r="1" fill="#a855f7" fill-opacity="0.14" />
+    <pattern id="dotGrid" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="0.9" fill="#a855f7" fill-opacity="0.16" />
     </pattern>
     <filter id="orbBlur" x="-50%" y="-50%" width="200%" height="200%">
-      <feGaussianBlur stdDeviation="42" />
+      <feGaussianBlur stdDeviation="46" />
     </filter>
-    <filter id="cyanTileGlow" x="-40%" y="-40%" width="180%" height="180%">
-      <feGaussianBlur stdDeviation="1.6" result="b" />
+    <filter id="cyanIsoGlow" x="-40%" y="-40%" width="180%" height="180%">
+      <feGaussianBlur stdDeviation="1.8" result="b" />
       <feMerge>
         <feMergeNode in="b" />
         <feMergeNode in="SourceGraphic" />
@@ -339,55 +331,49 @@ function renderCommitsSvg(stats) {
     </clipPath>
   </defs>
   <style>
-    @keyframes tileWave {
-      0%, 100% { fill-opacity: 0.78; }
-      50% { fill-opacity: 1; }
+    @keyframes towerGlow {
+      0%, 100% { opacity: 0.86; }
+      50% { opacity: 1; }
     }
     @keyframes orbFloat {
-      0%, 100% { opacity: 0.22; }
-      50% { opacity: 0.42; }
+      0%, 100% { opacity: 0.24; }
+      50% { opacity: 0.44; }
     }
     @keyframes sweep {
       0% { transform: translateX(-220px); }
       100% { transform: translateX(960px); }
     }
-    @keyframes barPulse {
-      0%, 100% { opacity: 0.85; }
-      50% { opacity: 1; }
-    }
     .orb { animation: orbFloat 5.5s ease-in-out infinite; }
-    .sheen { animation: sweep 5.2s linear infinite; }
-    .bar-pulse { animation: barPulse 3s ease-in-out infinite; }
+    .sheen { animation: sweep 5s linear infinite; }
     ${waveRules}
   </style>
 
   <g clip-path="url(#cardClip)">
     <rect width="${width}" height="${height}" fill="#06020f" />
     <rect width="${width}" height="${height}" fill="url(#dotGrid)" />
-    <circle cx="130" cy="70" r="140" fill="#a855f7" filter="url(#orbBlur)" class="orb" />
-    <circle cx="720" cy="${height - 80}" r="150" fill="#00f0ff" filter="url(#orbBlur)" class="orb" />
+    <circle cx="140" cy="95" r="150" fill="#a855f7" filter="url(#orbBlur)" class="orb" />
+    <circle cx="710" cy="260" r="160" fill="#00f0ff" filter="url(#orbBlur)" class="orb" />
     <rect x="0" y="0" width="${width}" height="3" fill="url(#neonGrad)" />
     <rect x="0" y="0" width="180" height="3" fill="url(#sheenGrad)" class="sheen" />
   </g>
   <rect x="0.5" y="0.5" width="${width - 1}" height="${height - 1}" rx="14" fill="none" stroke="#a855f7" stroke-opacity="0.55" />
 
-  <text x="26" y="34" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="800" letter-spacing="0.4">Yearwise Commit Matrix</text>
-  <rect x="242" y="19" width="52" height="20" rx="10" fill="#091f2c" stroke="#00f0ff" stroke-opacity="0.7" />
-  <circle cx="254" cy="29" r="3.5" fill="#00f0ff">
+  <text x="26" y="34" fill="#ffffff" font-family="ui-sans-serif, system-ui, -apple-system, sans-serif" font-size="18" font-weight="800">3D Isometric Commit Skyline</text>
+  <rect x="278" y="18" width="54" height="20" rx="10" fill="#091f2c" stroke="#00f0ff" stroke-opacity="0.7" />
+  <circle cx="290" cy="28" r="3.5" fill="#00f0ff">
     <animate attributeName="opacity" values="1;0.25;1" dur="1.8s" repeatCount="indefinite" />
   </circle>
-  <text x="263" y="33" fill="#00f0ff" font-family="ui-monospace, monospace" font-size="10" font-weight="700">LIVE</text>
-  <text x="26" y="56" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">All-time ${fmtNum(stats.allTimeContributions)} contributions (${years[years.length - 1]?.year ?? ""}–${years[0]?.year ?? ""}) · Peak ${fmtNum(stats.allTimePeakCount)}/day (${escXml(fmtDateLabel(stats.allTimePeakDate))})</text>
+  <text x="299" y="32" fill="#00f0ff" font-family="ui-monospace, monospace" font-size="10" font-weight="700">LIVE</text>
+  <text x="26" y="55" fill="#94a3b8" font-family="ui-monospace, monospace" font-size="11.5">All-time ${fmtNum(stats.allTimeContributions)} contributions (${years[years.length - 1]?.year ?? ""}–${years[0]?.year ?? ""}) · Peak ${fmtNum(stats.allTimePeakCount)}/day (${escXml(fmtDateLabel(stats.allTimePeakDate))})</text>
 
-  <rect x="${width - 216}" y="20" width="192" height="28" rx="8" fill="#120b24" stroke="#a855f7" stroke-opacity="0.45" />
-  <text x="${width - 120}" y="38" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">${fmtNum(stats.mergedPrCount)} Merged PRs · ${stats.streak.current}d Streak</text>
+  <rect x="${width - 234}" y="19" width="210" height="28" rx="8" fill="#120b24" stroke="#a855f7" stroke-opacity="0.45" />
+  <text x="${width - 129}" y="37" text-anchor="middle" fill="#e2e8f0" font-family="ui-monospace, monospace" font-size="11" font-weight="700">${fmtNum(stats.mergedPrCount)} Merged PRs · ${stats.streak.current}d Streak</text>
 
-  ${yearSections}
+  ${prisms.join("")}
+  ${yearCards}
 
-  <text x="26" y="${legendY}" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Animated yearwise GitHub calendar · Auto-synced via GitHub Actions (${escXml(stats.updatedDate)})</text>
-  <text x="${legendX}" y="${legendY}" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Less</text>
-  ${legendBoxes}
-  <text x="${legendX + 108}" y="${legendY}" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">More</text>
+  <text x="26" y="${height - 14}" fill="#64748b" font-family="ui-monospace, monospace" font-size="10">Isometric 53-week skyline + yearwise totals · Auto-updated daily (${escXml(stats.updatedDate)})</text>
+  <text x="${width - 24}" y="${height - 14}" text-anchor="end" fill="#00f0ff" font-family="ui-monospace, monospace" font-size="10">Interactive Explorer ↗ aaryanvyas.github.io</text>
 </svg>
 `;
 }
@@ -691,6 +677,7 @@ async function fetchMetrics() {
     reviews: cc.totalPullRequestReviewContributions ?? 0,
     languages,
     streak,
+    rollingWeeks: cc.contributionCalendar?.weeks ?? [],
     yearlyCalendars,
     updatedDate,
   };
