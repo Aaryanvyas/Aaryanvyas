@@ -7,8 +7,17 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 47,
+  "mergedPrCount": 48,
   "recentMergedPrs": [
+    {
+      "number": 114,
+      "title": "fix(engine): scope PositionRepository.upsert_position and unique constraint by tenant_id",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/114",
+      "mergedAt": "2026-12-16T19:12:13Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
     {
       "number": 89,
       "title": "feat: allow exclude_labels per watchlist entry",
@@ -70,15 +79,6 @@
       "mergedAt": "2026-12-16T05:22:22Z",
       "repository": {
         "nameWithOwner": "Aakif-Kohari/DevCrate"
-      }
-    },
-    {
-      "number": 46,
-      "title": "fix(engine): ignore default export removal through star barrels",
-      "url": "https://github.com/xukobong/nodedots/pull/46",
-      "mergedAt": "2026-12-13T16:38:36Z",
-      "repository": {
-        "nameWithOwner": "xukobong/nodedots"
       }
     }
   ],
@@ -144,12 +144,12 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 785,
-  "allTimeContributions": 789,
+  "totalContributions": 790,
+  "allTimeContributions": 794,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 677,
-  "prs": 55,
+  "commits": 678,
+  "prs": 57,
   "reviews": 0,
   "languages": [
     {
@@ -204,8 +204,8 @@
     }
   ],
   "streak": {
-    "current": 13,
-    "currentRange": "Dec 4, 2026 – Dec 16, 2026",
+    "current": 14,
+    "currentRange": "Dec 4, 2026 – Dec 17, 2026",
     "longest": 27,
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
@@ -1890,7 +1890,11 @@
         },
         {
           "date": "2026-12-16",
-          "contributionCount": 8
+          "contributionCount": 10
+        },
+        {
+          "date": "2026-12-17",
+          "contributionCount": 3
         }
       ]
     }
@@ -1898,12 +1902,12 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 785,
-      "commits": 677,
-      "prs": 55,
+      "totalContributions": 790,
+      "commits": 678,
+      "prs": 57,
       "issues": 10,
       "reviews": 0,
-      "activeDays": 137,
+      "activeDays": 138,
       "maxDayCount": 49,
       "maxDayDate": "2026-12-13",
       "weeks": [
@@ -3507,11 +3511,11 @@
             },
             {
               "date": "2026-12-16",
-              "contributionCount": 8
+              "contributionCount": 10
             },
             {
               "date": "2026-12-17",
-              "contributionCount": 0
+              "contributionCount": 3
             },
             {
               "date": "2026-12-18",
@@ -6956,5 +6960,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-16"
+  "updatedDate": "2026-12-17"
 }
