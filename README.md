@@ -127,7 +127,7 @@ const developer = {
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-17):** **48** merged PRs • **794** total contributions (2024–2026) • **14d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
+- **Latest Snapshot (2026-12-18):** **48** merged PRs • **795** total contributions (2024–2026) • **14d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
 - [`esploro-group/bondfoundry#114`](https://github.com/esploro-group/bondfoundry/pull/114) — fix(engine): scope PositionRepository.upsert_position and unique constraint by tenant_id
