@@ -84,7 +84,7 @@ const developer = {
 | **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
 | **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
 
-- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->48+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
+- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->51+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
 
 ---
 
@@ -127,14 +127,14 @@ const developer = {
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-18):** **48** merged PRs • **795** total contributions (2024–2026) • **14d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
+- **Latest Snapshot (2026-12-19):** **51** merged PRs • **812** total contributions (2024–2026) • **16d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
+- [`esploro-group/bondfoundry#128`](https://github.com/esploro-group/bondfoundry/pull/128) — fix(agent): align role prompts with registered MCP tools and resources
+- [`nishanth-kj/Web-Utils#1298`](https://github.com/nishanth-kj/Web-Utils/pull/1298) — WU-#1220 Implement Youtube Chapters Formatter
+- [`esploro-group/bondfoundry#127`](https://github.com/esploro-group/bondfoundry/pull/127) — feat(mcp): add read-only batch_risk tool to desk server
 - [`esploro-group/bondfoundry#114`](https://github.com/esploro-group/bondfoundry/pull/114) — fix(engine): scope PositionRepository.upsert_position and unique constraint by tenant_id
 - [`BakaryGibba/oss-issue-radar#89`](https://github.com/BakaryGibba/oss-issue-radar/pull/89) — feat: allow exclude_labels per watchlist entry
-- [`xukobong/nodedots#51`](https://github.com/xukobong/nodedots/pull/51) — fix(engine): respect Next.js pageExtensions for route files
-- [`srpadmanabhuni/agentest#902`](https://github.com/srpadmanabhuni/agentest/pull/902) — test(t6-008): add pass/fail trace pair for late constraint retention
-- [`xukobong/nodedots#49`](https://github.com/xukobong/nodedots/pull/49) — fix(engine): resolve effective exports across nested star barrels
 <!-- RECENT_PRS:END -->
 
 ---

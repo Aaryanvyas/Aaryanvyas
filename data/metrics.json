@@ -7,8 +7,35 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 48,
+  "mergedPrCount": 51,
   "recentMergedPrs": [
+    {
+      "number": 128,
+      "title": "fix(agent): align role prompts with registered MCP tools and resources",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/128",
+      "mergedAt": "2026-12-18T18:06:01Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
+    {
+      "number": 1298,
+      "title": "WU-#1220 Implement Youtube Chapters Formatter",
+      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1298",
+      "mergedAt": "2026-12-18T16:25:54Z",
+      "repository": {
+        "nameWithOwner": "nishanth-kj/Web-Utils"
+      }
+    },
+    {
+      "number": 127,
+      "title": "feat(mcp): add read-only batch_risk tool to desk server",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/127",
+      "mergedAt": "2026-12-18T15:11:10Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
     {
       "number": 114,
       "title": "fix(engine): scope PositionRepository.upsert_position and unique constraint by tenant_id",
@@ -52,33 +79,6 @@
       "mergedAt": "2026-12-14T11:05:49Z",
       "repository": {
         "nameWithOwner": "xukobong/nodedots"
-      }
-    },
-    {
-      "number": 47,
-      "title": "fix(engine): keep partly-resolved star barrels uncertain",
-      "url": "https://github.com/xukobong/nodedots/pull/47",
-      "mergedAt": "2026-12-14T06:45:35Z",
-      "repository": {
-        "nameWithOwner": "xukobong/nodedots"
-      }
-    },
-    {
-      "number": 87,
-      "title": "test: cover contribution_rules() claim and AI policy rules",
-      "url": "https://github.com/BakaryGibba/oss-issue-radar/pull/87",
-      "mergedAt": "2026-12-14T05:23:09Z",
-      "repository": {
-        "nameWithOwner": "BakaryGibba/oss-issue-radar"
-      }
-    },
-    {
-      "number": 153,
-      "title": "feat(color-shades-generator): add 50-950 scale and token exporter",
-      "url": "https://github.com/Aakif-Kohari/DevCrate/pull/153",
-      "mergedAt": "2026-12-16T05:22:22Z",
-      "repository": {
-        "nameWithOwner": "Aakif-Kohari/DevCrate"
       }
     }
   ],
@@ -144,12 +144,12 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 791,
-  "allTimeContributions": 795,
+  "totalContributions": 808,
+  "allTimeContributions": 812,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 679,
-  "prs": 57,
+  "commits": 682,
+  "prs": 68,
   "reviews": 0,
   "languages": [
     {
@@ -204,8 +204,8 @@
     }
   ],
   "streak": {
-    "current": 14,
-    "currentRange": "Dec 4, 2026 – Dec 17, 2026",
+    "current": 16,
+    "currentRange": "Dec 4, 2026 – Dec 19, 2026",
     "longest": 27,
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
@@ -1898,7 +1898,11 @@
         },
         {
           "date": "2026-12-18",
-          "contributionCount": 0
+          "contributionCount": 11
+        },
+        {
+          "date": "2026-12-19",
+          "contributionCount": 6
         }
       ]
     }
@@ -1906,12 +1910,12 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 791,
-      "commits": 679,
-      "prs": 57,
+      "totalContributions": 808,
+      "commits": 682,
+      "prs": 68,
       "issues": 10,
       "reviews": 0,
-      "activeDays": 138,
+      "activeDays": 140,
       "maxDayCount": 49,
       "maxDayDate": "2026-12-13",
       "weeks": [
@@ -3523,11 +3527,11 @@
             },
             {
               "date": "2026-12-18",
-              "contributionCount": 0
+              "contributionCount": 11
             },
             {
               "date": "2026-12-19",
-              "contributionCount": 0
+              "contributionCount": 6
             }
           ]
         },
@@ -6964,5 +6968,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-18"
+  "updatedDate": "2026-12-19"
 }
