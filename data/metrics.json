@@ -7,8 +7,71 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 51,
+  "mergedPrCount": 59,
   "recentMergedPrs": [
+    {
+      "number": 95,
+      "title": "docs(storage): clarify stored attachment metadata vs offline bytes (#65)",
+      "url": "https://github.com/aiowapy/aiowapy/pull/95",
+      "mergedAt": "2026-12-19T12:19:21Z",
+      "repository": {
+        "nameWithOwner": "aiowapy/aiowapy"
+      }
+    },
+    {
+      "number": 94,
+      "title": "docs(media): contrast regular audio file vs voice note (#66)",
+      "url": "https://github.com/aiowapy/aiowapy/pull/94",
+      "mergedAt": "2026-12-19T12:17:43Z",
+      "repository": {
+        "nameWithOwner": "aiowapy/aiowapy"
+      }
+    },
+    {
+      "number": 10,
+      "title": "fix(usage): scan config dot-directories like .storybook and .vitepress (#2)",
+      "url": "https://github.com/Dewolf1/dep-why-check/pull/10",
+      "mergedAt": "2026-12-19T09:36:46Z",
+      "repository": {
+        "nameWithOwner": "Dewolf1/dep-why-check"
+      }
+    },
+    {
+      "number": 96,
+      "title": "test(validator): verify refresh rejects folder-name mismatch (#93)",
+      "url": "https://github.com/metraflaxtech-png/agent-toolbelt/pull/96",
+      "mergedAt": "2026-12-19T10:23:16Z",
+      "repository": {
+        "nameWithOwner": "metraflaxtech-png/agent-toolbelt"
+      }
+    },
+    {
+      "number": 66,
+      "title": "docs: add Spanish README translation (#49)",
+      "url": "https://github.com/Aderali06/stocklint/pull/66",
+      "mergedAt": "2026-12-20T01:28:42Z",
+      "repository": {
+        "nameWithOwner": "Aderali06/stocklint"
+      }
+    },
+    {
+      "number": 1301,
+      "title": "WU-#1216 Implement Social Character Counter",
+      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1301",
+      "mergedAt": "2026-12-19T20:50:00Z",
+      "repository": {
+        "nameWithOwner": "nishanth-kj/Web-Utils"
+      }
+    },
+    {
+      "number": 1300,
+      "title": "WU-#1219 Implement Thread Splitter",
+      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1300",
+      "mergedAt": "2026-12-19T20:50:00Z",
+      "repository": {
+        "nameWithOwner": "nishanth-kj/Web-Utils"
+      }
+    },
     {
       "number": 128,
       "title": "fix(agent): align role prompts with registered MCP tools and resources",
@@ -16,69 +79,6 @@
       "mergedAt": "2026-12-18T18:06:01Z",
       "repository": {
         "nameWithOwner": "esploro-group/bondfoundry"
-      }
-    },
-    {
-      "number": 1298,
-      "title": "WU-#1220 Implement Youtube Chapters Formatter",
-      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1298",
-      "mergedAt": "2026-12-18T16:25:54Z",
-      "repository": {
-        "nameWithOwner": "nishanth-kj/Web-Utils"
-      }
-    },
-    {
-      "number": 127,
-      "title": "feat(mcp): add read-only batch_risk tool to desk server",
-      "url": "https://github.com/esploro-group/bondfoundry/pull/127",
-      "mergedAt": "2026-12-18T15:11:10Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/bondfoundry"
-      }
-    },
-    {
-      "number": 114,
-      "title": "fix(engine): scope PositionRepository.upsert_position and unique constraint by tenant_id",
-      "url": "https://github.com/esploro-group/bondfoundry/pull/114",
-      "mergedAt": "2026-12-16T19:12:13Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/bondfoundry"
-      }
-    },
-    {
-      "number": 89,
-      "title": "feat: allow exclude_labels per watchlist entry",
-      "url": "https://github.com/BakaryGibba/oss-issue-radar/pull/89",
-      "mergedAt": "2026-12-16T02:02:53Z",
-      "repository": {
-        "nameWithOwner": "BakaryGibba/oss-issue-radar"
-      }
-    },
-    {
-      "number": 51,
-      "title": "fix(engine): respect Next.js pageExtensions for route files",
-      "url": "https://github.com/xukobong/nodedots/pull/51",
-      "mergedAt": "2026-12-14T13:48:17Z",
-      "repository": {
-        "nameWithOwner": "xukobong/nodedots"
-      }
-    },
-    {
-      "number": 902,
-      "title": "test(t6-008): add pass/fail trace pair for late constraint retention",
-      "url": "https://github.com/srpadmanabhuni/agentest/pull/902",
-      "mergedAt": "2026-12-15T12:34:18Z",
-      "repository": {
-        "nameWithOwner": "srpadmanabhuni/agentest"
-      }
-    },
-    {
-      "number": 49,
-      "title": "fix(engine): resolve effective exports across nested star barrels",
-      "url": "https://github.com/xukobong/nodedots/pull/49",
-      "mergedAt": "2026-12-14T11:05:49Z",
-      "repository": {
-        "nameWithOwner": "xukobong/nodedots"
       }
     }
   ],
@@ -144,12 +144,12 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 808,
-  "allTimeContributions": 812,
+  "totalContributions": 829,
+  "allTimeContributions": 833,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 682,
-  "prs": 68,
+  "commits": 693,
+  "prs": 74,
   "reviews": 0,
   "languages": [
     {
@@ -210,38 +210,6 @@
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
   "rollingWeeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-12-14",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-15",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-16",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-17",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-18",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-19",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-20",
-          "contributionCount": 0
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1898,11 +1866,19 @@
         },
         {
           "date": "2026-12-18",
-          "contributionCount": 11
+          "contributionCount": 14
         },
         {
           "date": "2026-12-19",
-          "contributionCount": 6
+          "contributionCount": 24
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-20",
+          "contributionCount": 0
         }
       ]
     }
@@ -1910,9 +1886,9 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 808,
-      "commits": 682,
-      "prs": 68,
+      "totalContributions": 829,
+      "commits": 693,
+      "prs": 74,
       "issues": 10,
       "reviews": 0,
       "activeDays": 140,
@@ -3527,11 +3503,11 @@
             },
             {
               "date": "2026-12-18",
-              "contributionCount": 11
+              "contributionCount": 14
             },
             {
               "date": "2026-12-19",
-              "contributionCount": 6
+              "contributionCount": 24
             }
           ]
         },
@@ -6968,5 +6944,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-19"
+  "updatedDate": "2026-12-20"
 }
