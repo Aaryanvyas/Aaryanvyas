@@ -84,7 +84,7 @@ const developer = {
 | **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
 | **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
 
-- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->59+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
+- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->65+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
 
 ---
 
@@ -127,14 +127,14 @@ const developer = {
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-20):** **59** merged PRs • **833** total contributions (2024–2026) • **16d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
+- **Latest Snapshot (2026-12-21):** **65** merged PRs • **847** total contributions (2024–2026) • **18d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
+- [`esploro-group/carveout#73`](https://github.com/esploro-group/carveout/pull/73) — test(packs): add COBS 4.12A.13R and 4.12B violation scenarios (#6)
+- [`aiowapy/aiowapy#105`](https://github.com/aiowapy/aiowapy/pull/105) — docs(receiving): distinguish HistorySyncEvent from live MessageEvent (#63)
+- [`nishanth-kj/Web-Utils#1326`](https://github.com/nishanth-kj/Web-Utils/pull/1326) — WU-#691 Implement Subtitle Converter
+- [`esploro-group/bondfoundry#138`](https://github.com/esploro-group/bondfoundry/pull/138) — docs(integrations): document bondfoundry-desk batch formats (#23)
 - [`aiowapy/aiowapy#95`](https://github.com/aiowapy/aiowapy/pull/95) — docs(storage): clarify stored attachment metadata vs offline bytes (#65)
-- [`aiowapy/aiowapy#94`](https://github.com/aiowapy/aiowapy/pull/94) — docs(media): contrast regular audio file vs voice note (#66)
-- [`Dewolf1/dep-why-check#10`](https://github.com/Dewolf1/dep-why-check/pull/10) — fix(usage): scan config dot-directories like .storybook and .vitepress (#2)
-- [`metraflaxtech-png/agent-toolbelt#96`](https://github.com/metraflaxtech-png/agent-toolbelt/pull/96) — test(validator): verify refresh rejects folder-name mismatch (#93)
-- [`Aderali06/stocklint#66`](https://github.com/Aderali06/stocklint/pull/66) — docs: add Spanish README translation (#49)
 <!-- RECENT_PRS:END -->
 
 ---

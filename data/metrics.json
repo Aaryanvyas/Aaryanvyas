@@ -7,8 +7,44 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 59,
+  "mergedPrCount": 65,
   "recentMergedPrs": [
+    {
+      "number": 73,
+      "title": "test(packs): add COBS 4.12A.13R and 4.12B violation scenarios (#6)",
+      "url": "https://github.com/esploro-group/carveout/pull/73",
+      "mergedAt": "2026-12-20T21:02:47Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/carveout"
+      }
+    },
+    {
+      "number": 105,
+      "title": "docs(receiving): distinguish HistorySyncEvent from live MessageEvent (#63)",
+      "url": "https://github.com/aiowapy/aiowapy/pull/105",
+      "mergedAt": "2026-12-20T13:45:22Z",
+      "repository": {
+        "nameWithOwner": "aiowapy/aiowapy"
+      }
+    },
+    {
+      "number": 1326,
+      "title": "WU-#691 Implement Subtitle Converter",
+      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1326",
+      "mergedAt": "2026-12-20T17:43:45Z",
+      "repository": {
+        "nameWithOwner": "nishanth-kj/Web-Utils"
+      }
+    },
+    {
+      "number": 138,
+      "title": "docs(integrations): document bondfoundry-desk batch formats (#23)",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/138",
+      "mergedAt": "2026-12-20T12:46:34Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
     {
       "number": 95,
       "title": "docs(storage): clarify stored attachment metadata vs offline bytes (#65)",
@@ -16,6 +52,15 @@
       "mergedAt": "2026-12-19T12:19:21Z",
       "repository": {
         "nameWithOwner": "aiowapy/aiowapy"
+      }
+    },
+    {
+      "number": 12,
+      "title": "fix(usage): skip top-level .gitignore directories (#3)",
+      "url": "https://github.com/Dewolf1/dep-why-check/pull/12",
+      "mergedAt": "2026-12-20T18:57:49Z",
+      "repository": {
+        "nameWithOwner": "Dewolf1/dep-why-check"
       }
     },
     {
@@ -34,51 +79,6 @@
       "mergedAt": "2026-12-19T09:36:46Z",
       "repository": {
         "nameWithOwner": "Dewolf1/dep-why-check"
-      }
-    },
-    {
-      "number": 96,
-      "title": "test(validator): verify refresh rejects folder-name mismatch (#93)",
-      "url": "https://github.com/metraflaxtech-png/agent-toolbelt/pull/96",
-      "mergedAt": "2026-12-19T10:23:16Z",
-      "repository": {
-        "nameWithOwner": "metraflaxtech-png/agent-toolbelt"
-      }
-    },
-    {
-      "number": 66,
-      "title": "docs: add Spanish README translation (#49)",
-      "url": "https://github.com/Aderali06/stocklint/pull/66",
-      "mergedAt": "2026-12-20T01:28:42Z",
-      "repository": {
-        "nameWithOwner": "Aderali06/stocklint"
-      }
-    },
-    {
-      "number": 1301,
-      "title": "WU-#1216 Implement Social Character Counter",
-      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1301",
-      "mergedAt": "2026-12-19T20:50:00Z",
-      "repository": {
-        "nameWithOwner": "nishanth-kj/Web-Utils"
-      }
-    },
-    {
-      "number": 1300,
-      "title": "WU-#1219 Implement Thread Splitter",
-      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1300",
-      "mergedAt": "2026-12-19T20:50:00Z",
-      "repository": {
-        "nameWithOwner": "nishanth-kj/Web-Utils"
-      }
-    },
-    {
-      "number": 128,
-      "title": "fix(agent): align role prompts with registered MCP tools and resources",
-      "url": "https://github.com/esploro-group/bondfoundry/pull/128",
-      "mergedAt": "2026-12-18T18:06:01Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/bondfoundry"
       }
     }
   ],
@@ -144,12 +144,12 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 829,
-  "allTimeContributions": 833,
+  "totalContributions": 843,
+  "allTimeContributions": 847,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 693,
-  "prs": 74,
+  "commits": 699,
+  "prs": 81,
   "reviews": 0,
   "languages": [
     {
@@ -204,8 +204,8 @@
     }
   ],
   "streak": {
-    "current": 16,
-    "currentRange": "Dec 4, 2026 – Dec 19, 2026",
+    "current": 18,
+    "currentRange": "Dec 4, 2026 – Dec 21, 2026",
     "longest": 27,
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
@@ -1878,7 +1878,11 @@
       "contributionDays": [
         {
           "date": "2026-12-20",
-          "contributionCount": 0
+          "contributionCount": 11
+        },
+        {
+          "date": "2026-12-21",
+          "contributionCount": 3
         }
       ]
     }
@@ -1886,12 +1890,12 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 829,
-      "commits": 693,
-      "prs": 74,
+      "totalContributions": 843,
+      "commits": 699,
+      "prs": 81,
       "issues": 10,
       "reviews": 0,
-      "activeDays": 140,
+      "activeDays": 142,
       "maxDayCount": 49,
       "maxDayDate": "2026-12-13",
       "weeks": [
@@ -3515,11 +3519,11 @@
           "contributionDays": [
             {
               "date": "2026-12-20",
-              "contributionCount": 0
+              "contributionCount": 11
             },
             {
               "date": "2026-12-21",
-              "contributionCount": 0
+              "contributionCount": 3
             },
             {
               "date": "2026-12-22",
@@ -6944,5 +6948,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-20"
+  "updatedDate": "2026-12-21"
 }
