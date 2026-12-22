@@ -1,14 +1,32 @@
 {
   "username": "Aaryanvyas",
   "name": "Aryan vyas",
-  "bio": "",
-  "avatarUrl": "https://avatars.githubusercontent.com/u/188873438?v=4",
+  "bio": "Full-stack TypeScript & Python developer building backend services, CLI tools, and MCP integrations.",
+  "avatarUrl": "https://avatars.githubusercontent.com/u/188873438?u=09e8e1fc35473fed37fb2763c002416a50d5fac6&v=4",
   "followers": 3,
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 65,
+  "mergedPrCount": 67,
   "recentMergedPrs": [
+    {
+      "number": 69,
+      "title": "docs: refresh docs/GOOD_FIRST_ISSUES.md (#64)",
+      "url": "https://github.com/Aderali06/stocklint/pull/69",
+      "mergedAt": "2026-12-22T06:13:11Z",
+      "repository": {
+        "nameWithOwner": "Aderali06/stocklint"
+      }
+    },
+    {
+      "number": 105,
+      "title": "Add Aaryanvyas talent page",
+      "url": "https://github.com/esploro-group/talent/pull/105",
+      "mergedAt": "2026-12-21T10:24:08Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/talent"
+      }
+    },
     {
       "number": 73,
       "title": "test(packs): add COBS 4.12A.13R and 4.12B violation scenarios (#6)",
@@ -59,24 +77,6 @@
       "title": "fix(usage): skip top-level .gitignore directories (#3)",
       "url": "https://github.com/Dewolf1/dep-why-check/pull/12",
       "mergedAt": "2026-12-20T18:57:49Z",
-      "repository": {
-        "nameWithOwner": "Dewolf1/dep-why-check"
-      }
-    },
-    {
-      "number": 94,
-      "title": "docs(media): contrast regular audio file vs voice note (#66)",
-      "url": "https://github.com/aiowapy/aiowapy/pull/94",
-      "mergedAt": "2026-12-19T12:17:43Z",
-      "repository": {
-        "nameWithOwner": "aiowapy/aiowapy"
-      }
-    },
-    {
-      "number": 10,
-      "title": "fix(usage): scan config dot-directories like .storybook and .vitepress (#2)",
-      "url": "https://github.com/Dewolf1/dep-why-check/pull/10",
-      "mergedAt": "2026-12-19T09:36:46Z",
       "repository": {
         "nameWithOwner": "Dewolf1/dep-why-check"
       }
@@ -144,12 +144,12 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 843,
-  "allTimeContributions": 847,
+  "totalContributions": 848,
+  "allTimeContributions": 852,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 699,
-  "prs": 81,
+  "commits": 701,
+  "prs": 83,
   "reviews": 0,
   "languages": [
     {
@@ -1882,7 +1882,11 @@
         },
         {
           "date": "2026-12-21",
-          "contributionCount": 3
+          "contributionCount": 8
+        },
+        {
+          "date": "2026-12-22",
+          "contributionCount": 0
         }
       ]
     }
@@ -1890,9 +1894,9 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 843,
-      "commits": 699,
-      "prs": 81,
+      "totalContributions": 848,
+      "commits": 701,
+      "prs": 83,
       "issues": 10,
       "reviews": 0,
       "activeDays": 142,
@@ -3523,7 +3527,7 @@
             },
             {
               "date": "2026-12-21",
-              "contributionCount": 3
+              "contributionCount": 8
             },
             {
               "date": "2026-12-22",
@@ -6948,5 +6952,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-21"
+  "updatedDate": "2026-12-22"
 }
