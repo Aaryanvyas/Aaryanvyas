@@ -7,8 +7,62 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 67,
+  "mergedPrCount": 73,
   "recentMergedPrs": [
+    {
+      "number": 17,
+      "title": "feat(lockfile): add pnpm-lock.yaml parser and auto-detection (#7)",
+      "url": "https://github.com/Dewolf1/dep-why-check/pull/17",
+      "mergedAt": "2026-12-22T21:56:11Z",
+      "repository": {
+        "nameWithOwner": "Dewolf1/dep-why-check"
+      }
+    },
+    {
+      "number": 423,
+      "title": "fix(ui): keep surrogate pairs intact at chat search snippet boundaries (#201)",
+      "url": "https://github.com/orcaonmars/orbit-desktop/pull/423",
+      "mergedAt": "2026-12-22T22:19:35Z",
+      "repository": {
+        "nameWithOwner": "orcaonmars/orbit-desktop"
+      }
+    },
+    {
+      "number": 239,
+      "title": "fix(eval): validate load_battery YAML structure and duplicate ids (#226)",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/239",
+      "mergedAt": "2026-12-23T02:36:48Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
+    {
+      "number": 238,
+      "title": "fix(fix): format ExecutionReport decimals without exponents (#225)",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/238",
+      "mergedAt": "2026-12-22T17:35:45Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
+    {
+      "number": 237,
+      "title": "fix(fix): strictly validate FIX dates and reject bad SettlDate (#232)",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/237",
+      "mergedAt": "2026-12-22T17:29:10Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
+    {
+      "number": 236,
+      "title": "fix(engine): preserve zero base_rate and slope in MockCurveProvider (#231)",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/236",
+      "mergedAt": "2026-12-22T17:20:40Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
     {
       "number": 69,
       "title": "docs: refresh docs/GOOD_FIRST_ISSUES.md (#64)",
@@ -25,60 +79,6 @@
       "mergedAt": "2026-12-21T10:24:08Z",
       "repository": {
         "nameWithOwner": "esploro-group/talent"
-      }
-    },
-    {
-      "number": 73,
-      "title": "test(packs): add COBS 4.12A.13R and 4.12B violation scenarios (#6)",
-      "url": "https://github.com/esploro-group/carveout/pull/73",
-      "mergedAt": "2026-12-20T21:02:47Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/carveout"
-      }
-    },
-    {
-      "number": 105,
-      "title": "docs(receiving): distinguish HistorySyncEvent from live MessageEvent (#63)",
-      "url": "https://github.com/aiowapy/aiowapy/pull/105",
-      "mergedAt": "2026-12-20T13:45:22Z",
-      "repository": {
-        "nameWithOwner": "aiowapy/aiowapy"
-      }
-    },
-    {
-      "number": 1326,
-      "title": "WU-#691 Implement Subtitle Converter",
-      "url": "https://github.com/nishanth-kj/Web-Utils/pull/1326",
-      "mergedAt": "2026-12-20T17:43:45Z",
-      "repository": {
-        "nameWithOwner": "nishanth-kj/Web-Utils"
-      }
-    },
-    {
-      "number": 138,
-      "title": "docs(integrations): document bondfoundry-desk batch formats (#23)",
-      "url": "https://github.com/esploro-group/bondfoundry/pull/138",
-      "mergedAt": "2026-12-20T12:46:34Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/bondfoundry"
-      }
-    },
-    {
-      "number": 95,
-      "title": "docs(storage): clarify stored attachment metadata vs offline bytes (#65)",
-      "url": "https://github.com/aiowapy/aiowapy/pull/95",
-      "mergedAt": "2026-12-19T12:19:21Z",
-      "repository": {
-        "nameWithOwner": "aiowapy/aiowapy"
-      }
-    },
-    {
-      "number": 12,
-      "title": "fix(usage): skip top-level .gitignore directories (#3)",
-      "url": "https://github.com/Dewolf1/dep-why-check/pull/12",
-      "mergedAt": "2026-12-20T18:57:49Z",
-      "repository": {
-        "nameWithOwner": "Dewolf1/dep-why-check"
       }
     }
   ],
@@ -144,12 +144,12 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 848,
-  "allTimeContributions": 852,
+  "totalContributions": 870,
+  "allTimeContributions": 874,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 701,
-  "prs": 83,
+  "commits": 708,
+  "prs": 94,
   "reviews": 0,
   "languages": [
     {
@@ -174,7 +174,7 @@
     },
     {
       "name": "HTML",
-      "size": 117939,
+      "size": 117943,
       "color": "#e34c26"
     },
     {
@@ -204,8 +204,8 @@
     }
   ],
   "streak": {
-    "current": 18,
-    "currentRange": "Dec 4, 2026 – Dec 21, 2026",
+    "current": 20,
+    "currentRange": "Dec 4, 2026 – Dec 23, 2026",
     "longest": 27,
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
@@ -1886,7 +1886,11 @@
         },
         {
           "date": "2026-12-22",
-          "contributionCount": 0
+          "contributionCount": 19
+        },
+        {
+          "date": "2026-12-23",
+          "contributionCount": 3
         }
       ]
     }
@@ -1894,12 +1898,12 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 848,
-      "commits": 701,
-      "prs": 83,
-      "issues": 10,
+      "totalContributions": 870,
+      "commits": 708,
+      "prs": 94,
+      "issues": 12,
       "reviews": 0,
-      "activeDays": 142,
+      "activeDays": 144,
       "maxDayCount": 49,
       "maxDayDate": "2026-12-13",
       "weeks": [
@@ -3531,11 +3535,11 @@
             },
             {
               "date": "2026-12-22",
-              "contributionCount": 0
+              "contributionCount": 19
             },
             {
               "date": "2026-12-23",
-              "contributionCount": 0
+              "contributionCount": 3
             },
             {
               "date": "2026-12-24",
@@ -6952,5 +6956,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-22"
+  "updatedDate": "2026-12-23"
 }
