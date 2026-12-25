@@ -127,7 +127,7 @@ const developer = {
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-24):** **77** merged PRs • **882** total contributions (2024–2026) • **21d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
+- **Latest Snapshot (2026-12-25):** **77** merged PRs • **882** total contributions (2024–2026) • **21d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
 - [`esploro-group/lexcore#135`](https://github.com/esploro-group/lexcore/pull/135) — feat(cli): render observations as Markdown (#3)
