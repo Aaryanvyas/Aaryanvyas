@@ -7,7 +7,7 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 77,
+  "mergedPrCount": 81,
   "recentMergedPrs": [
     {
       "number": 135,
@@ -34,6 +34,15 @@
       "mergedAt": "2026-12-23T22:01:09Z",
       "repository": {
         "nameWithOwner": "Dewolf1/dep-why-check"
+      }
+    },
+    {
+      "number": 355,
+      "title": "fix(demo): restore runnable offline bundled-tools demo (#354)",
+      "url": "https://github.com/study8677/repobrain/pull/355",
+      "mergedAt": "2026-12-25T08:49:07Z",
+      "repository": {
+        "nameWithOwner": "study8677/repobrain"
       }
     },
     {
@@ -70,15 +79,6 @@
       "mergedAt": "2026-12-23T13:52:45Z",
       "repository": {
         "nameWithOwner": "esploro-group/carveout"
-      }
-    },
-    {
-      "number": 238,
-      "title": "fix(fix): format ExecutionReport decimals without exponents (#225)",
-      "url": "https://github.com/esploro-group/bondfoundry/pull/238",
-      "mergedAt": "2026-12-22T17:35:45Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/bondfoundry"
       }
     }
   ],
@@ -144,11 +144,11 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 878,
-  "allTimeContributions": 882,
+  "totalContributions": 882,
+  "allTimeContributions": 886,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 713,
+  "commits": 717,
   "prs": 96,
   "reviews": 0,
   "languages": [
@@ -204,8 +204,8 @@
     }
   ],
   "streak": {
-    "current": 21,
-    "currentRange": "Dec 4, 2026 – Dec 24, 2026",
+    "current": 22,
+    "currentRange": "Dec 4, 2026 – Dec 25, 2026",
     "longest": 27,
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
@@ -1878,7 +1878,7 @@
       "contributionDays": [
         {
           "date": "2026-12-20",
-          "contributionCount": 11
+          "contributionCount": 14
         },
         {
           "date": "2026-12-21",
@@ -1898,6 +1898,10 @@
         },
         {
           "date": "2026-12-25",
+          "contributionCount": 1
+        },
+        {
+          "date": "2026-12-26",
           "contributionCount": 0
         }
       ]
@@ -1906,12 +1910,12 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 878,
-      "commits": 713,
+      "totalContributions": 882,
+      "commits": 717,
       "prs": 96,
       "issues": 12,
       "reviews": 0,
-      "activeDays": 145,
+      "activeDays": 146,
       "maxDayCount": 49,
       "maxDayDate": "2026-12-13",
       "weeks": [
@@ -3535,7 +3539,7 @@
           "contributionDays": [
             {
               "date": "2026-12-20",
-              "contributionCount": 11
+              "contributionCount": 14
             },
             {
               "date": "2026-12-21",
@@ -3555,7 +3559,7 @@
             },
             {
               "date": "2026-12-25",
-              "contributionCount": 0
+              "contributionCount": 1
             },
             {
               "date": "2026-12-26",
@@ -6964,5 +6968,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-25"
+  "updatedDate": "2026-12-26"
 }

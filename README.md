@@ -84,7 +84,7 @@ const developer = {
 | **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
 | **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
 
-- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->77+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
+- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->81+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
 
 ---
 
@@ -127,14 +127,14 @@ const developer = {
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2026-12-25):** **77** merged PRs • **882** total contributions (2024–2026) • **21d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
+- **Latest Snapshot (2026-12-26):** **81** merged PRs • **886** total contributions (2024–2026) • **22d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
 - [`esploro-group/lexcore#135`](https://github.com/esploro-group/lexcore/pull/135) — feat(cli): render observations as Markdown (#3)
 - [`Aderali06/stocklint#72`](https://github.com/Aderali06/stocklint/pull/72) — feat(profiles): add Artgrid profile, fixtures, and tests (#60)
 - [`Dewolf1/dep-why-check#18`](https://github.com/Dewolf1/dep-why-check/pull/18) — feat(lockfile): add yarn.lock (v1 & Berry) parser (#8)
+- [`study8677/repobrain#355`](https://github.com/study8677/repobrain/pull/355) — fix(demo): restore runnable offline bundled-tools demo (#354)
 - [`Dewolf1/dep-why-check#17`](https://github.com/Dewolf1/dep-why-check/pull/17) — feat(lockfile): add pnpm-lock.yaml parser and auto-detection (#7)
-- [`orcaonmars/orbit-desktop#423`](https://github.com/orcaonmars/orbit-desktop/pull/423) — fix(ui): keep surrogate pairs intact at chat search snippet boundaries (#201)
 <!-- RECENT_PRS:END -->
 
 ---
