@@ -7,7 +7,7 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 81,
+  "mergedPrCount": 82,
   "recentMergedPrs": [
     {
       "number": 135,
@@ -46,6 +46,15 @@
       }
     },
     {
+      "number": 138,
+      "title": "docs(scan): add incomplete-xccdf.xml example and mixed-result test (#130)",
+      "url": "https://github.com/invicton/bakex/pull/138",
+      "mergedAt": "2026-12-26T12:56:23Z",
+      "repository": {
+        "nameWithOwner": "invicton/bakex"
+      }
+    },
+    {
       "number": 17,
       "title": "feat(lockfile): add pnpm-lock.yaml parser and auto-detection (#7)",
       "url": "https://github.com/Dewolf1/dep-why-check/pull/17",
@@ -70,15 +79,6 @@
       "mergedAt": "2026-12-23T02:36:48Z",
       "repository": {
         "nameWithOwner": "esploro-group/bondfoundry"
-      }
-    },
-    {
-      "number": 107,
-      "title": "fix(cli): print JSON for carveout demo --show-facts --json (#105)",
-      "url": "https://github.com/esploro-group/carveout/pull/107",
-      "mergedAt": "2026-12-23T13:52:45Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/carveout"
       }
     }
   ],
@@ -144,11 +144,11 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 882,
-  "allTimeContributions": 886,
+  "totalContributions": 883,
+  "allTimeContributions": 887,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 717,
+  "commits": 718,
   "prs": 96,
   "reviews": 0,
   "languages": [
@@ -204,44 +204,12 @@
     }
   ],
   "streak": {
-    "current": 22,
-    "currentRange": "Dec 4, 2026 – Dec 25, 2026",
+    "current": 23,
+    "currentRange": "Dec 4, 2026 – Dec 26, 2026",
     "longest": 27,
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
   "rollingWeeks": [
-    {
-      "contributionDays": [
-        {
-          "date": "2025-12-21",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-22",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-23",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-24",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-25",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-26",
-          "contributionCount": 0
-        },
-        {
-          "date": "2025-12-27",
-          "contributionCount": 0
-        }
-      ]
-    },
     {
       "contributionDays": [
         {
@@ -1902,6 +1870,14 @@
         },
         {
           "date": "2026-12-26",
+          "contributionCount": 1
+        }
+      ]
+    },
+    {
+      "contributionDays": [
+        {
+          "date": "2026-12-27",
           "contributionCount": 0
         }
       ]
@@ -1910,12 +1886,12 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 882,
-      "commits": 717,
+      "totalContributions": 883,
+      "commits": 718,
       "prs": 96,
       "issues": 12,
       "reviews": 0,
-      "activeDays": 146,
+      "activeDays": 147,
       "maxDayCount": 49,
       "maxDayDate": "2026-12-13",
       "weeks": [
@@ -3563,7 +3539,7 @@
             },
             {
               "date": "2026-12-26",
-              "contributionCount": 0
+              "contributionCount": 1
             }
           ]
         },
@@ -6968,5 +6944,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-26"
+  "updatedDate": "2026-12-27"
 }
