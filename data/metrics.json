@@ -7,8 +7,26 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 82,
+  "mergedPrCount": 84,
   "recentMergedPrs": [
+    {
+      "number": 58,
+      "title": "feat(cli): add --fail-on-vuln and --fail-on-unused flags (#35)",
+      "url": "https://github.com/Dewolf1/dep-why-check/pull/58",
+      "mergedAt": "2026-12-28T13:47:18Z",
+      "repository": {
+        "nameWithOwner": "Dewolf1/dep-why-check"
+      }
+    },
+    {
+      "number": 268,
+      "title": "feat(plugin): add optional bondfoundry-governed stdio MCP server (#119)",
+      "url": "https://github.com/esploro-group/bondfoundry/pull/268",
+      "mergedAt": "2026-12-28T11:16:15Z",
+      "repository": {
+        "nameWithOwner": "esploro-group/bondfoundry"
+      }
+    },
     {
       "number": 135,
       "title": "feat(cli): render observations as Markdown (#3)",
@@ -61,24 +79,6 @@
       "mergedAt": "2026-12-22T21:56:11Z",
       "repository": {
         "nameWithOwner": "Dewolf1/dep-why-check"
-      }
-    },
-    {
-      "number": 423,
-      "title": "fix(ui): keep surrogate pairs intact at chat search snippet boundaries (#201)",
-      "url": "https://github.com/orcaonmars/orbit-desktop/pull/423",
-      "mergedAt": "2026-12-22T22:19:35Z",
-      "repository": {
-        "nameWithOwner": "orcaonmars/orbit-desktop"
-      }
-    },
-    {
-      "number": 239,
-      "title": "fix(eval): validate load_battery YAML structure and duplicate ids (#226)",
-      "url": "https://github.com/esploro-group/bondfoundry/pull/239",
-      "mergedAt": "2026-12-23T02:36:48Z",
-      "repository": {
-        "nameWithOwner": "esploro-group/bondfoundry"
       }
     }
   ],
@@ -144,11 +144,11 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 886,
-  "allTimeContributions": 890,
+  "totalContributions": 888,
+  "allTimeContributions": 892,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 718,
+  "commits": 720,
   "prs": 99,
   "reviews": 0,
   "languages": [
@@ -1882,7 +1882,11 @@
         },
         {
           "date": "2026-12-28",
-          "contributionCount": 3
+          "contributionCount": 5
+        },
+        {
+          "date": "2026-12-29",
+          "contributionCount": 0
         }
       ]
     }
@@ -1890,8 +1894,8 @@
   "yearlyCalendars": [
     {
       "year": 2026,
-      "totalContributions": 886,
-      "commits": 718,
+      "totalContributions": 888,
+      "commits": 720,
       "prs": 99,
       "issues": 12,
       "reviews": 0,
@@ -3555,7 +3559,7 @@
             },
             {
               "date": "2026-12-28",
-              "contributionCount": 3
+              "contributionCount": 5
             },
             {
               "date": "2026-12-29",
@@ -6948,5 +6952,5 @@
       ]
     }
   ],
-  "updatedDate": "2026-12-28"
+  "updatedDate": "2026-12-29"
 }
