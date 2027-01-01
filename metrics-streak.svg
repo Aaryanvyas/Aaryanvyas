@@ -11,7 +11,7 @@
 
   <text x="142" y="54" text-anchor="middle" fill="#f0f6fc" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="28" font-weight="800">892</text>
   <text x="142" y="84" text-anchor="middle" fill="#38bdf8" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">All-Time Contributions</text>
-  <text x="142" y="108" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">2024 – 2026</text>
+  <text x="142" y="108" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">2024 – 2027</text>
 
   <line x1="283" y1="24" x2="283" y2="130" stroke="#21262d" />
 
@@ -29,5 +29,5 @@
   <text x="708" y="84" text-anchor="middle" fill="#39d353" font-family="ui-sans-serif, system-ui, sans-serif" font-size="14" font-weight="600">Longest Streak (Days)</text>
   <text x="708" y="108" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="11">Jul 24, 2026 – Aug 19, 2026</text>
 
-  <text x="425" y="140" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Automated daily refresh at 00:30 UTC • Updated 2026-12-31</text>
+  <text x="425" y="140" text-anchor="middle" fill="#8b949e" font-family="ui-monospace, monospace" font-size="10">Automated daily refresh at 00:30 UTC • Updated 2027-01-01</text>
 </svg>
