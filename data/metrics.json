@@ -7,13 +7,31 @@
   "publicRepos": 18,
   "totalStars": 2,
   "totalForks": 1,
-  "mergedPrCount": 88,
+  "mergedPrCount": 90,
   "recentMergedPrs": [
+    {
+      "number": 36,
+      "title": "fix(cli): distinguish empty, duplicate, and unknown --checks entries (#26)",
+      "url": "https://github.com/andreyborisovichbusiness-cmyk/agent-review-coordinator/pull/36",
+      "mergedAt": "2027-01-01T17:10:40Z",
+      "repository": {
+        "nameWithOwner": "andreyborisovichbusiness-cmyk/agent-review-coordinator"
+      }
+    },
     {
       "number": 58,
       "title": "feat(cli): add --fail-on-vuln and --fail-on-unused flags (#35)",
       "url": "https://github.com/Dewolf1/dep-why-check/pull/58",
       "mergedAt": "2026-12-28T13:47:18Z",
+      "repository": {
+        "nameWithOwner": "Dewolf1/dep-why-check"
+      }
+    },
+    {
+      "number": 57,
+      "title": "feat(terminal): display OSV advisory URLs in terminal output (#39)",
+      "url": "https://github.com/Dewolf1/dep-why-check/pull/57",
+      "mergedAt": "2027-01-01T15:03:41Z",
       "repository": {
         "nameWithOwner": "Dewolf1/dep-why-check"
       }
@@ -61,24 +79,6 @@
       "mergedAt": "2026-12-25T08:49:07Z",
       "repository": {
         "nameWithOwner": "study8677/repobrain"
-      }
-    },
-    {
-      "number": 138,
-      "title": "docs(scan): add incomplete-xccdf.xml example and mixed-result test (#130)",
-      "url": "https://github.com/invicton/bakex/pull/138",
-      "mergedAt": "2026-12-26T12:56:23Z",
-      "repository": {
-        "nameWithOwner": "invicton/bakex"
-      }
-    },
-    {
-      "number": 17,
-      "title": "feat(lockfile): add pnpm-lock.yaml parser and auto-detection (#7)",
-      "url": "https://github.com/Dewolf1/dep-why-check/pull/17",
-      "mergedAt": "2026-12-22T21:56:11Z",
-      "repository": {
-        "nameWithOwner": "Dewolf1/dep-why-check"
       }
     }
   ],
@@ -144,12 +144,12 @@
       "languageColor": "#3572A5"
     }
   ],
-  "totalContributions": 888,
-  "allTimeContributions": 892,
+  "totalContributions": 899,
+  "allTimeContributions": 903,
   "allTimePeakCount": 49,
   "allTimePeakDate": "2026-12-13",
-  "commits": 720,
-  "prs": 99,
+  "commits": 726,
+  "prs": 102,
   "reviews": 0,
   "languages": [
     {
@@ -179,7 +179,7 @@
     },
     {
       "name": "C++",
-      "size": 82168,
+      "size": 82517,
       "color": "#f34b7d"
     },
     {
@@ -204,8 +204,8 @@
     }
   ],
   "streak": {
-    "current": 0,
-    "currentRange": "No active streak",
+    "current": 1,
+    "currentRange": "Jan 1, 2027 – Jan 1, 2027",
     "longest": 27,
     "longestRange": "Jul 24, 2026 – Aug 19, 2026"
   },
@@ -1898,6 +1898,10 @@
         },
         {
           "date": "2027-01-01",
+          "contributionCount": 11
+        },
+        {
+          "date": "2027-01-02",
           "contributionCount": 0
         }
       ]
@@ -1906,20 +1910,20 @@
   "yearlyCalendars": [
     {
       "year": 2027,
-      "totalContributions": 0,
-      "commits": 0,
-      "prs": 0,
+      "totalContributions": 11,
+      "commits": 6,
+      "prs": 3,
       "issues": 0,
       "reviews": 0,
-      "activeDays": 0,
-      "maxDayCount": 0,
+      "activeDays": 1,
+      "maxDayCount": 11,
       "maxDayDate": "2027-01-01",
       "weeks": [
         {
           "contributionDays": [
             {
               "date": "2027-01-01",
-              "contributionCount": 0
+              "contributionCount": 11
             },
             {
               "date": "2027-01-02",
@@ -8649,5 +8653,5 @@
       ]
     }
   ],
-  "updatedDate": "2027-01-01"
+  "updatedDate": "2027-01-02"
 }

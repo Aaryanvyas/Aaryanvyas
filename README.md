@@ -84,7 +84,7 @@ const developer = {
 | **[`PulseRouteAI`](https://github.com/Aaryanvyas/PulseRouteAI)** | Disaster distress message triage & resource extraction with ML urgency classification and 3D GIS command dashboard | Python, scikit-learn |
 | **[`PromptForgeAI`](https://github.com/Aaryanvyas/PromptForgeAI)** | Full-stack AI prompt optimization studio with Chain-of-Thought, Role, and Few-Shot workflows | React, Tailwind CSS, MongoDB |
 
-- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->88+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
+- 🌐 **Open Source Contributions:** **<!-- MERGED_PRS_COUNT:START -->90+ merged pull requests<!-- MERGED_PRS_COUNT:END -->** across active repositories including [`DevCrate`](https://github.com/Aakif-Kohari/DevCrate), [`UltimateHealth`](https://github.com/SB2318/UltimateHealth), [`nodedots`](https://github.com/xukobong/nodedots), [`snap-validate`](https://github.com/aniru-dh21/snap-validate), [`wordtide`](https://github.com/Jatinprajapati7869/wordtide), [`f3-nation`](https://github.com/F3-Nation/f3-nation), [`backlot`](https://github.com/brekkylab/backlot), and [`oss-issue-radar`](https://github.com/BakaryGibba/oss-issue-radar).
 
 ---
 
@@ -127,14 +127,14 @@ const developer = {
 </div>
 
 <!-- RECENT_PRS:START -->
-- **Latest Snapshot (2027-01-01):** **88** merged PRs • **892** total contributions (2024–2027) • **0d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
+- **Latest Snapshot (2027-01-02):** **90** merged PRs • **903** total contributions (2024–2027) • **1d** active streak (**27d** best) • **18** public repos • Top stack: TypeScript, JavaScript, Python, CSS
 
 **Recently Merged Open-Source PRs:**
+- [`andreyborisovichbusiness-cmyk/agent-review-coordinator#36`](https://github.com/andreyborisovichbusiness-cmyk/agent-review-coordinator/pull/36) — fix(cli): distinguish empty, duplicate, and unknown --checks entries (#26)
 - [`Dewolf1/dep-why-check#58`](https://github.com/Dewolf1/dep-why-check/pull/58) — feat(cli): add --fail-on-vuln and --fail-on-unused flags (#35)
+- [`Dewolf1/dep-why-check#57`](https://github.com/Dewolf1/dep-why-check/pull/57) — feat(terminal): display OSV advisory URLs in terminal output (#39)
 - [`esploro-group/bondfoundry#268`](https://github.com/esploro-group/bondfoundry/pull/268) — feat(plugin): add optional bondfoundry-governed stdio MCP server (#119)
 - [`esploro-group/lexcore#135`](https://github.com/esploro-group/lexcore/pull/135) — feat(cli): render observations as Markdown (#3)
-- [`Aderali06/stocklint#72`](https://github.com/Aderali06/stocklint/pull/72) — feat(profiles): add Artgrid profile, fixtures, and tests (#60)
-- [`Dewolf1/dep-why-check#18`](https://github.com/Dewolf1/dep-why-check/pull/18) — feat(lockfile): add yarn.lock (v1 & Berry) parser (#8)
 <!-- RECENT_PRS:END -->
 
 ---
